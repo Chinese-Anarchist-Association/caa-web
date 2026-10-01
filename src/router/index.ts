@@ -89,21 +89,6 @@ const router = createRouter({
             component: lazyLoadGuard(()=>import('@/views/Notice/Notice.vue')),
         },
         {
-            path: '/asc',
-            name: 'anonymousSecureCommunication',
-            component: lazyLoadGuard(()=>import('@/views/AnonymousSecureCommunication/AnonymousSecureCommunication_List.vue')),
-        },
-        {
-            path: '/asc/pu',
-            name: 'anonymousSecureCommunication_publicRoom',
-            component:lazyLoadGuard(()=>import('@/views/AnonymousSecureCommunication/ascPublicRoom.vue')),
-        },
-        {
-            path: '/asc/pr',
-            name: 'anonymousSecureCommunication_privateRoom',
-            component:lazyLoadGuard(()=>import('@/views/AnonymousSecureCommunication/ascPrivateRoom.vue')),
-        },
-        {
             path: '/ai',
             name: 'llmAi',
             component: lazyLoadGuard(()=>import('@/views/llmAi/llmAi.vue')),

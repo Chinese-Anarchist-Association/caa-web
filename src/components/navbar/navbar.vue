@@ -177,9 +177,6 @@ onMounted(()=>{
               <li class="nav-item col-lg-auto text-center">
                 <router-link class="nav-link" :class="{'active':(curRouteName=='onlineSelfVerificationor')}" aria-current="page" :to="{ name: 'onlineSelfVerificationor'}">{{t(`${lp}.onlineSelfVerificationor`)}}</router-link>
               </li>
-              <li class="nav-item col-lg-auto text-center">
-                <router-link class="nav-link" :class="{'active':(curRouteName=='anonymousSecureCommunication'|| curRouteName?.startsWith('anonymousSecureCommunication_'))}" aria-current="page" :to="{ name: 'anonymousSecureCommunication'}">{{t(`${lp}.anonymousSecureCommunication`)}}</router-link>
-              </li>
             </ul>
           </li>
         </ul>
