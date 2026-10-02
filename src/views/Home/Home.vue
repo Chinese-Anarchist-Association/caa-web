@@ -185,6 +185,36 @@ void easterEgg;
       <div class="container">
         <div class="row">
           <div class="col-12 text-center">
+            <h2 data-aos="fade-down">{{t(`${lp}.txt-34`)}}</h2>
+          </div>
+          <div class="col-12">
+            <div class="bor-rad" data-aos="fade-up">
+              <div class="p-2">
+                <span>nothing</span>
+              </div>
+              <div>
+                <router-link class="btn btn-primary w-100 h-100 d-flex justify-content-center align-items-center no-rad" :to="{path: '/Library'}">
+                  {{t(`${lp}.txt-36`)}}
+                </router-link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="pt-2rem pb-2rem bg-a overflow-hidden">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center">
+            <h2 data-aos="fade-down">{{t(`${lp}.txt-35`)}}</h2>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="pt-2rem pb-2rem bg-b overflow-hidden">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center">
             <h2 data-aos="fade-down">{{`${t(`${lp}.txt-32`)}${t(`${lp}.txt-0-0`)}`}}</h2>
           </div>
           <div class="col-12 mt-2">
