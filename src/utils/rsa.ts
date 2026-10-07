@@ -4,7 +4,7 @@ export type RsaKey={
     publicKey:string,
     privateKey:string,
 }
-export function getNewRsaKey(size:number=2048){
+export function getNewRsaKey(size:number=2048):RsaKey{
     const jse = new JSEncrypt({
         default_key_size: size.toString(),
     });
