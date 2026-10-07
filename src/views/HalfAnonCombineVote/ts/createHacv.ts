@@ -1,12 +1,15 @@
 import {ref, type Ref} from "vue";
 import voteListDataEncPw from '../json/voteListDataEncPw.json';
-import {getNewRsaKey} from "@/utils/rsa.ts";
+import {getNewRsaKey, rsaEnc} from "@/utils/rsa.ts";
 import {encryptString} from "@/utils/cryptoString.ts";
+import {isDev} from "@/ts/env/packMode.ts";
 
 export type VoteListData={
     pubKey:string,
     voteItem:string[],
     voteTitle:string,
+    //用于验证私钥是否正确的一串密文
+    priKeyVerify:string,
 };
 
 export default function (lang:string[]){
@@ -50,17 +53,23 @@ export default function (lang:string[]){
     }
 
     function run(){
-        const key = getNewRsaKey(16);
-        voteListData.value={
-            pubKey:key.publicKey,
-            voteItem:voteList.value,
-            voteTitle:voteTitle.value,
-        };
-        voteListDataEnc.value = encryptString(JSON.stringify(voteListData.value),voteListDataEncPw.value);
-        prKey.value=key.privateKey;
-        prKeyEnc.value = encryptString(prKey.value,voteListDataEncPw.value);
+        try {
+            const key = getNewRsaKey(512);
+            //console.log(rsaEnc(voteListDataEncPw.value,key.publicKey))
+            voteListData.value = {
+                pubKey: key.publicKey,
+                voteItem: voteList.value,
+                voteTitle: voteTitle.value,
+                priKeyVerify: rsaEnc(voteListDataEncPw.value, key.publicKey) as string,
+            };
+            voteListDataEnc.value = encryptString(JSON.stringify(voteListData.value), voteListDataEncPw.value);
+            prKey.value = key.privateKey;
+            prKeyEnc.value = encryptString(prKey.value, voteListDataEncPw.value);
 
-        toCheckViewBtn_isDis_update();
+            toCheckViewBtn_isDis_update();
+        }catch (e){
+            if (isDev) console.error(e);
+        }
     }
 
     async function prKey_copyBtn_click(){

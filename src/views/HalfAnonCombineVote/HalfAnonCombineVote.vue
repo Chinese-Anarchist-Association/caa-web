@@ -4,6 +4,7 @@ import {useTitle} from "@vueuse/core";
 import {ref, type Ref} from "vue";
 import createHacv from "@/views/HalfAnonCombineVote/ts/createHacv.ts";
 import doHacv from "@/views/HalfAnonCombineVote/ts/doHacv.ts";
+import checkHacv from "@/views/HalfAnonCombineVote/ts/checkHacv.ts";
 
 const {lt:t,gt}=autoUseI18n();
 
@@ -46,6 +47,18 @@ const {
   doVoteDataEnc:doHacv_doVoteDataEnc,
   doVoteDataEnc_copyBtn_click:doHacv_doVoteDataEnc_copyBtn_click,
 }=doHacv();
+
+const {
+  voteListDataEnc:chHacv_voteListDataEnc,
+  prKeyEnc:chHacv_prKeyEnc,
+  checkData:chHacv_checkData,
+  alert_show:chHacv_alert_show,
+  alert_langKey:chHacv_alert_langKey,
+  checkVote_show:chHacv_checkVote_show,
+  voteListData:chHacv_voteListData,
+  prKey:chHacv_prKey,
+  dataInputGroup_isDis:chHacv_dataInputGroup_isDis,
+}=checkHacv();
 </script>
 
 <template>
@@ -109,6 +122,29 @@ const {
     <div class="row" v-else-if="currView==='check'">
       <div class="col-12 text-center">
         <h2>{{t('checkViewBtn')}}</h2>
+      </div>
+      <div class="col-12 mt-2">
+        <div class="input-group">
+          <label class="input-group-text">{{t('crHacv.voteListData-title')}}</label>
+          <textarea type="text" class="form-control" v-model="chHacv_voteListDataEnc" :disabled="chHacv_dataInputGroup_isDis"/>
+        </div>
+        <div class="input-group">
+          <label class="input-group-text">{{t('crHacv.prKey-title')}}</label>
+          <textarea type="text" class="form-control" v-model="chHacv_prKeyEnc" :disabled="chHacv_dataInputGroup_isDis"/>
+        </div>
+        <div class="text-center mt-2">
+          <button class="btn btn-primary" @click="chHacv_checkData()" :disabled="chHacv_dataInputGroup_isDis">{{t('chHacv.checkDataBtn')}}</button>
+        </div>
+        <div class="alert alert-danger mt-2" role="alert" v-show="chHacv_alert_show">{{t(`chHacv.alert.${chHacv_alert_langKey}`)}}</div>
+      </div>
+      <hr class="mt-4 mb-4"/>
+      <div v-show="chHacv_checkVote_show">
+        <div class="col-12">
+          <p>{{chHacv_voteListData?.voteTitle}}</p>
+        </div>
+        <div class="col-12">
+
+        </div>
       </div>
     </div>
     <div class="row" v-else-if="currView=='do'">
@@ -190,6 +226,14 @@ const {
       },
       "doVoteBtn": "投票",
       "doVoteData-title": "投票数据"
+    },
+    "chHacv": {
+      "checkDataBtn": "开始查看投票",
+      "alert": {
+        "nothing": "",
+        "vldErr": "投票列表数据错误",
+        "pkErr": "密钥错误"
+      }
     }
   }
 }
