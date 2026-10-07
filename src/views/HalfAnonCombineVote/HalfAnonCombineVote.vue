@@ -3,12 +3,13 @@ import {autoUseI18n} from "@/utils/i18nUtils.ts";
 import {useTitle} from "@vueuse/core";
 import {ref, type Ref} from "vue";
 import createHacv from "@/views/HalfAnonCombineVote/ts/createHacv.ts";
+import doHacv from "@/views/HalfAnonCombineVote/ts/doHacv.ts";
 
 const {lt:t,gt}=autoUseI18n();
 
 useTitle(`${t('title')} - ${gt('global.name')}`);
 
-const currView:Ref<'start'|'create'|'check'>=ref('start');
+const currView:Ref<'start'|'create'|'check'|'do'>=ref('start');
 
 const {
   voteList:crHacv_voteList,
@@ -22,23 +23,48 @@ const {
   runBtn_isDis:crHacv_runBtn_isDis,
   toCheckViewBtn_click:crHacv_toCheckViewBtn_click,
   toCheckViewBtn_isDis:crHacv_toCheckViewBtn_isDis,
+  voteTitle:crHacv_voteTitle,
+  voteTitleBox_change:crHacv_voteTitleBox_change,
 }=createHacv(
     [
         t('crHacv.lang.0'),
     ]
 );
+
+const {
+  voteListDataEnc:doHacv_voteListDataEnc,
+  readData:doHacv_readData,
+  alert_show:doHacv_alert_show,
+  alert_langKey:doHacv_alert_langKey,
+  doVote_show:doHacv_doVote_show,
+  voteListData:doHacv_voteListData,
+  selVoteItemIndexStr:doHacv_selVoteItemIndexStr,
+  voteListDataInputGroup_isDis:doHacv_voteListDataInputGroup_isDis,
+  doVoteBtn_isDis:doHacv_doVoteBtn_isDis,
+  doVoteBtn_click:doHacv_doVoteBtn_click,
+  selVoteItem_change:doHacv_selVoteItem_change,
+  doVoteDataEnc:doHacv_doVoteDataEnc,
+  doVoteDataEnc_copyBtn_click:doHacv_doVoteDataEnc_copyBtn_click,
+}=doHacv();
 </script>
 
 <template>
 <div id="hacVote">
   <div v-if="currView==='start'" class="d-flex justify-content-center align-items-center h-100">
     <button class="btn btn-primary" @click="currView='create'">{{t('createViewBtn')}}</button>
+    <button class="btn btn-primary" @click="currView='do'">{{t('doViewBtn')}}</button>
     <button class="btn btn-primary" @click="currView='check'">{{t('checkViewBtn')}}</button>
   </div>
   <div class="container pt-3" v-else>
     <div class="row" v-if="currView==='create'">
       <div class="col-12 text-center">
         <h2>{{t('createViewBtn')}}</h2>
+      </div>
+      <div class="col-12 mt-2">
+        <div class="input-group">
+          <label class="input-group-text">{{t('crHacv.voteTitle-title')}}</label>
+          <textarea type="text" class="form-control" v-model="crHacv_voteTitle" @change="crHacv_voteTitleBox_change()"/>
+        </div>
       </div>
       <div class="col-12 mt-2">
         <div>
@@ -85,6 +111,47 @@ const {
         <h2>{{t('checkViewBtn')}}</h2>
       </div>
     </div>
+    <div class="row" v-else-if="currView=='do'">
+      <div class="col-12 text-center">
+        <h2>{{t('doViewBtn')}}</h2>
+      </div>
+      <div class="col-12 mt-2">
+        <div class="input-group">
+          <label class="input-group-text">{{t('crHacv.voteListData-title')}}</label>
+          <textarea type="text" class="form-control" v-model="doHacv_voteListDataEnc" :disabled="doHacv_voteListDataInputGroup_isDis"/>
+          <button class="btn btn-primary" @click="doHacv_readData()" :disabled="doHacv_voteListDataInputGroup_isDis">{{t('doHacv.readDataBtn')}}</button>
+        </div>
+        <div class="alert alert-danger" role="alert" v-show="doHacv_alert_show">{{t(`doHacv.alert.${doHacv_alert_langKey}`)}}</div>
+      </div>
+      <hr class="mt-4 mb-4"/>
+      <div v-show="doHacv_doVote_show">
+        <div class="col-12">
+          <p>{{doHacv_voteListData?.voteTitle}}</p>
+        </div>
+        <div class="col-12">
+          <div v-for="(item, index) in doHacv_voteListData?.voteItem">
+            <div class="input-group">
+              <div class="input-group-text">
+                <input class="form-check-input mt-0" type="radio" name="doHacv_voteItem_radio" v-model="doHacv_selVoteItemIndexStr" :value="index" @change="doHacv_selVoteItem_change()">
+              </div>
+              <label class="form-control">{{item}}</label>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 mt-2 text-center">
+          <button class="btn btn-primary" @click="doHacv_doVoteBtn_click()" :disabled="doHacv_doVoteBtn_isDis">{{t('doHacv.doVoteBtn')}}</button>
+        </div>
+        <div class="col-12 mt-2">
+          <div class="input-group">
+            <label class="input-group-text">{{t('doHacv.doVoteData-title')}}</label>
+            <textarea type="text" class="form-control" disabled>{{doHacv_doVoteDataEnc}}</textarea>
+            <button class="btn btn-primary btn-outline-secondary" @click="doHacv_doVoteDataEnc_copyBtn_click">
+              <svg-bsi-copy class="bi" width="16" height="16"></svg-bsi-copy>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </div>
 </template>
@@ -101,6 +168,7 @@ const {
     "title": "半匿名联合投票",
     "createViewBtn": "创建投票",
     "checkViewBtn": "查看投票",
+    "doViewBtn": "进行投票",
     "crHacv": {
       "item-index": "投票选项-",
       "add": "新增投票选项",
@@ -111,7 +179,17 @@ const {
       "run": "创建投票列表数据",
       "prKey-title": "密钥",
       "voteListData-title": "投票列表数据",
-      "toCheckViewBtn": "查看投票"
+      "toCheckViewBtn": "查看投票",
+      "voteTitle-title": "投票标题"
+    },
+    "doHacv": {
+      "readDataBtn": "开始投票",
+      "alert": {
+        "nothing": "",
+        "readFail": "投票列表数据错误"
+      },
+      "doVoteBtn": "投票",
+      "doVoteData-title": "投票数据"
     }
   }
 }

@@ -6,6 +6,7 @@ import {encryptString} from "@/utils/cryptoString.ts";
 export type VoteListData={
     pubKey:string,
     voteItem:string[],
+    voteTitle:string,
 };
 
 export default function (lang:string[]){
@@ -15,13 +16,14 @@ export default function (lang:string[]){
     const prKeyEnc:Ref<string>=ref('');
     const voteListData:Ref<VoteListData|null>=ref(null);
     const voteListDataEnc:Ref<string>=ref('');
+    const voteTitle:Ref<string>=ref('');
 
     const runBtn_isDis:Ref<boolean>=ref(true);
     const toCheckViewBtn_isDis:Ref<boolean>=ref(true);
 
     function runBtn_isDis_update(){
         runBtn_isDis.value=
-            !(voteList.value.length>0)
+            !(voteList.value.length>0 && voteTitle.value!='')
         ;
     }
     function toCheckViewBtn_isDis_update(){
@@ -52,6 +54,7 @@ export default function (lang:string[]){
         voteListData.value={
             pubKey:key.publicKey,
             voteItem:voteList.value,
+            voteTitle:voteTitle.value,
         };
         voteListDataEnc.value = encryptString(JSON.stringify(voteListData.value),voteListDataEncPw.value);
         prKey.value=key.privateKey;
@@ -71,8 +74,12 @@ export default function (lang:string[]){
 
     }
 
+    function voteTitleBox_change(){
+        runBtn_isDis_update();
+    }
+
     return{
-        voteList,createVoteListItem,removeVoteListItem,run,runBtn_isDis,
+        voteList,createVoteListItem,removeVoteListItem,run,runBtn_isDis,voteTitle,voteTitleBox_change,
         prKey,prKeyEnc,voteListData,voteListDataEnc,prKey_copyBtn_click,voteListData_copyBtn_click,
         toCheckViewBtn_click,toCheckViewBtn_isDis,
     };
