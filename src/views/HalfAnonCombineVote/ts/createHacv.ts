@@ -1,9 +1,9 @@
 import {ref, type Ref} from "vue";
-import voteDataEncPw from '../json/voteDataEncPw.json';
+import voteListDataEncPw from '../json/voteListDataEncPw.json';
 import {getNewRsaKey} from "@/utils/rsa.ts";
 import {encryptString} from "@/utils/cryptoString.ts";
 
-export type VoteData={
+export type VoteListData={
     pubKey:string,
     voteItem:string[],
 };
@@ -13,8 +13,8 @@ export default function (lang:string[]){
     const voteList:Ref<string[]>=ref([]);
     const prKey:Ref<string>=ref('');
     const prKeyEnc:Ref<string>=ref('');
-    const voteData:Ref<VoteData|null>=ref(null);
-    const voteDataEnc:Ref<string>=ref('');
+    const voteListData:Ref<VoteListData|null>=ref(null);
+    const voteListDataEnc:Ref<string>=ref('');
 
     const runBtn_isDis:Ref<boolean>=ref(true);
     const toCheckViewBtn_isDis:Ref<boolean>=ref(true);
@@ -26,7 +26,7 @@ export default function (lang:string[]){
     }
     function toCheckViewBtn_isDis_update(){
         toCheckViewBtn_isDis.value=
-            !(prKeyEnc.value!='' && voteDataEnc.value!='')
+            !(prKeyEnc.value!='' && voteListDataEnc.value!='')
         ;
     }
 
@@ -49,13 +49,13 @@ export default function (lang:string[]){
 
     function run(){
         const key = getNewRsaKey(16);
-        voteData.value={
+        voteListData.value={
             pubKey:key.publicKey,
             voteItem:voteList.value,
         };
-        voteDataEnc.value = encryptString(JSON.stringify(voteData.value),voteDataEncPw.value);
+        voteListDataEnc.value = encryptString(JSON.stringify(voteListData.value),voteListDataEncPw.value);
         prKey.value=key.privateKey;
-        prKeyEnc.value = encryptString(prKey.value,voteDataEncPw.value);
+        prKeyEnc.value = encryptString(prKey.value,voteListDataEncPw.value);
 
         toCheckViewBtn_isDis_update();
     }
@@ -63,8 +63,8 @@ export default function (lang:string[]){
     async function prKey_copyBtn_click(){
         await navigator.clipboard.writeText(prKeyEnc.value);
     }
-    async function voteData_copyBtn_click(){
-        await navigator.clipboard.writeText(voteDataEnc.value);
+    async function voteListData_copyBtn_click(){
+        await navigator.clipboard.writeText(voteListDataEnc.value);
     }
 
     function toCheckViewBtn_click(){
@@ -73,7 +73,7 @@ export default function (lang:string[]){
 
     return{
         voteList,createVoteListItem,removeVoteListItem,run,runBtn_isDis,
-        prKey,prKeyEnc,voteData,voteDataEnc,prKey_copyBtn_click,voteData_copyBtn_click,
+        prKey,prKeyEnc,voteListData,voteListDataEnc,prKey_copyBtn_click,voteListData_copyBtn_click,
         toCheckViewBtn_click,toCheckViewBtn_isDis,
     };
 }

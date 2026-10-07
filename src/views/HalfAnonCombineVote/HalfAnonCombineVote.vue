@@ -15,10 +15,10 @@ const {
   createVoteListItem:crHacv_createVoteListItem,
   removeVoteListItem:crHacv_removeVoteListItem,
   prKey_copyBtn_click:crHacv_prKey_copyBtn_click,
-  voteData_copyBtn_click:crHacv_voteData_copyBtn_click,
+  voteListData_copyBtn_click:crHacv_voteListData_copyBtn_click,
   run:crHacv_run,
   prKeyEnc:crHacv_prKeyEnc,
-  voteDataEnc:crHacv_voteDataEnc,
+  voteListDataEnc:crHacv_voteListDataEnc,
   runBtn_isDis:crHacv_runBtn_isDis,
   toCheckViewBtn_click:crHacv_toCheckViewBtn_click,
   toCheckViewBtn_isDis:crHacv_toCheckViewBtn_isDis,
@@ -66,19 +66,24 @@ const {
       </div>
       <div class="col-12 col-md-6 mt-2">
         <div class="input-group">
-          <label class="input-group-text">{{t('crHacv.voteData-title')}}</label>
-          <textarea type="text" class="form-control" disabled>{{crHacv_voteDataEnc}}</textarea>
-          <button class="btn btn-primary btn-outline-secondary" @click="crHacv_voteData_copyBtn_click">
+          <label class="input-group-text">{{t('crHacv.voteListData-title')}}</label>
+          <textarea type="text" class="form-control" disabled>{{crHacv_voteListDataEnc}}</textarea>
+          <button class="btn btn-primary btn-outline-secondary" @click="crHacv_voteListData_copyBtn_click">
             <svg-bsi-copy class="bi" width="16" height="16"></svg-bsi-copy>
           </button>
         </div>
       </div>
       <div class="col-12 mt-2 text-center">
-        <button class="btn btn-primary" @click="crHacv_toCheckViewBtn_click" :disabled="crHacv_toCheckViewBtn_isDis">{{t('crHacv.toCheckViewBtn')}}</button>
+        <button class="btn btn-primary" @click="()=>{
+          crHacv_toCheckViewBtn_click();
+          currView='check';
+        }" :disabled="crHacv_toCheckViewBtn_isDis">{{t('crHacv.toCheckViewBtn')}}</button>
       </div>
     </div>
     <div class="row" v-else-if="currView==='check'">
-
+      <div class="col-12 text-center">
+        <h2>{{t('checkViewBtn')}}</h2>
+      </div>
     </div>
   </div>
 </div>
@@ -103,9 +108,9 @@ const {
       "lang": {
         "0": "新建投票-"
       },
-      "run": "创建投票数据",
+      "run": "创建投票列表数据",
       "prKey-title": "密钥",
-      "voteData-title": "投票数据",
+      "voteListData-title": "投票列表数据",
       "toCheckViewBtn": "查看投票"
     }
   }
