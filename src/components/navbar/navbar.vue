@@ -178,7 +178,7 @@ onMounted(()=>{
                 <router-link class="nav-link" :class="{'active':(curRouteName=='onlineSelfVerificationor')}" aria-current="page" :to="{ name: 'onlineSelfVerificationor'}">{{t(`${lp}.onlineSelfVerificationor`)}}</router-link>
               </li>
               <li class="nav-item col-lg-auto text-center">
-                <router-link class="nav-link" :class="{'active':(curRouteName=='halfAnonVote')}" aria-current="page" :to="{ name: 'halfAnonVote'}">{{t(`${lp}.halfAnonVote`)}}</router-link>
+                <router-link class="nav-link" :class="{'active':(curRouteName=='halfAnonVote')}" aria-current="page" :to="{ name: 'halfAnonCombineVote'}">{{t(`${lp}.halfAnonCombineVote`)}}</router-link>
               </li>
             </ul>
           </li>

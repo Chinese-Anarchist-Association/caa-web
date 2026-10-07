@@ -94,9 +94,9 @@ const router = createRouter({
             component: lazyLoadGuard(()=>import('@/views/llmAi/llmAi.vue')),
         },
         {
-            path: '/HalfAnonVote',
-            name: 'halfAnonVote',
-            component: lazyLoadGuard(()=>import('@/views/HalfAnonVote/HalfAnonVote.vue'))
+            path: '/HalfAnonCombineVote',
+            name: 'halfAnonCombineVote',
+            component: lazyLoadGuard(()=>import('@/views/HalfAnonCombineVote/HalfAnonCombineVote.vue'))
         },
 
 
