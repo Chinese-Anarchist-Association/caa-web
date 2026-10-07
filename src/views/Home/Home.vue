@@ -208,6 +208,35 @@ void easterEgg;
           <div class="col-12 text-center">
             <h2 data-aos="fade-down">{{t(`${lp}.txt-35`)}}</h2>
           </div>
+
+          <div class="col-6 col-md-3 mt-1">
+            <router-link class="card h-100" data-aos="fade-right" :to="{path: '/Library'}">
+              <div class="card-body d-flex justify-content-center align-items-center">
+                <span>test</span>
+              </div>
+            </router-link>
+          </div>
+          <div class="col-6 col-md-3 mt-1">
+            <router-link class="card h-100" data-aos="fade-left" :to="{path: '/Library'}">
+              <div class="card-body d-flex justify-content-center align-items-center">
+                <span>test</span>
+              </div>
+            </router-link>
+          </div>
+          <div class="col-6 col-md-3 mt-1">
+            <router-link class="card h-100" data-aos="fade-right" :to="{path: '/Library'}">
+              <div class="card-body d-flex justify-content-center align-items-center">
+                <span>test</span>
+              </div>
+            </router-link>
+          </div>
+          <div class="col-6 col-md-3 mt-1">
+            <router-link class="card h-100" data-aos="fade-left" :to="{path: '/Library'}">
+              <div class="card-body d-flex justify-content-center align-items-center">
+                <span>test</span>
+              </div>
+            </router-link>
+          </div>
         </div>
       </div>
     </section>
