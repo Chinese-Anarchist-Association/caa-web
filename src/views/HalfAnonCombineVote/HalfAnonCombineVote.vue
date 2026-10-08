@@ -69,10 +69,15 @@ const {
 
 <template>
 <div id="hacVote">
-  <div v-if="currView==='start'" class="d-flex justify-content-center align-items-center h-100">
-    <button class="btn btn-primary" @click="currView='create'">{{t('createViewBtn')}}</button>
-    <button class="btn btn-primary" @click="currView='do'">{{t('doViewBtn')}}</button>
-    <button class="btn btn-primary" @click="currView='check'">{{t('checkViewBtn')}}</button>
+  <div v-if="currView==='start'" class="d-flex justify-content-center align-items-center h-100" id="start">
+    <div class="text-center w-75">
+      <h1>{{t('title')}}</h1>
+      <em>{{t('expl.0')}}</em>
+      <p>{{t('expl.1')}}</p>
+      <button class="btn btn-primary to-view-btn" @click="currView='create'">{{t('createViewBtn')}}</button>
+      <button class="btn btn-primary to-view-btn" @click="currView='do'">{{t('doViewBtn')}}</button>
+      <button class="btn btn-primary to-view-btn" @click="currView='check'">{{t('checkViewBtn')}}</button>
+    </div>
   </div>
   <div class="container pt-3" v-else>
     <div class="row" v-if="currView==='create'">
@@ -122,8 +127,14 @@ const {
         <button class="btn btn-primary" @click="()=>{
           crHacv_toCheckViewBtn_click();
           currView='check';
+          chHacv_voteListDataEnc=crHacv_voteListDataEnc;
+          chHacv_prKeyEnc=crHacv_prKeyEnc;
         }" :disabled="crHacv_toCheckViewBtn_isDis">{{t('crHacv.toCheckViewBtn')}}</button>
       </div>
+
+      <!--<div class="expl">
+        <span>test</span>
+      </div>-->
     </div>
     <div class="row" v-else-if="currView==='check'" id="chHacv">
       <div class="col-12 text-center">
@@ -220,6 +231,11 @@ const {
 {
   "zh-CN": {
     "title": "半匿名联合投票",
+    "explain": "说明",
+    "expl": {
+      "0": "通过聊天平台辅助的一款半匿名投票工具。在投票期间，投票者将无法得知其它投票者的选择。投票结束后，所有投票者均可监督结果的真实性。",
+      "1": "使用说明：首先创建者进行创建投票，完成后将获得“投票列表数据”与“密钥”，“密钥”在投票期间需保持私密，“投票列表数据”公布给投票者们。投票者们需将“投票列表数据”放入“进行投票”中，选择一个投票选项后将获得“投票数据”，随后将“投票数据”公布。投票结束后，创建者将“投票列表数据”与“密钥”放入“查看投票”中，再将所有“投票数据”一一提交后即可查看投票结果。将“密钥”公布后，所有投票者均可以使用上述方法查看投票结果以确认投票结果的真实性。"
+    },
     "createViewBtn": "创建投票",
     "checkViewBtn": "查看投票",
     "doViewBtn": "进行投票",
