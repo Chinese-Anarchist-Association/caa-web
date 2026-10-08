@@ -37,7 +37,8 @@ export default function (){
 
     function doVoteBtn_click(){
         if (voteListData.value) {
-            const ie=rsaEnc(selVoteItemIndexStr.value, voteListData.value.pubKey);
+            const ie=rsaEnc(selVoteItemIndexStr.value.toString(), voteListData.value.pubKey);
+            //console.log(ie, selVoteItemIndexStr.value, voteListData.value.pubKey);
             if (ie) {
                 const dvd: DoVoteData = {
                     indexEnc: ie,

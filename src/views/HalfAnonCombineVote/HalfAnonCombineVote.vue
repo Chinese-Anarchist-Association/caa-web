@@ -56,8 +56,14 @@ const {
   alert_langKey:chHacv_alert_langKey,
   checkVote_show:chHacv_checkVote_show,
   voteListData:chHacv_voteListData,
-  prKey:chHacv_prKey,
+  //prKey:chHacv_prKey,
   dataInputGroup_isDis:chHacv_dataInputGroup_isDis,
+  voteNum:chHacv_voteNum,
+  getAllVoteNum:chHacv_getAllVoteNum,
+  doVoteDataEnc:chHacv_doVoteDataEnc,
+  doVoteDataEnc_commit:chHacv_doVoteDataEnc_commit,
+  alert2_show:chHacv_alert2_show,
+  alert2_langKey:chHacv_alert2_langKey,
 }=checkHacv();
 </script>
 
@@ -119,7 +125,7 @@ const {
         }" :disabled="crHacv_toCheckViewBtn_isDis">{{t('crHacv.toCheckViewBtn')}}</button>
       </div>
     </div>
-    <div class="row" v-else-if="currView==='check'">
+    <div class="row" v-else-if="currView==='check'" id="chHacv">
       <div class="col-12 text-center">
         <h2>{{t('checkViewBtn')}}</h2>
       </div>
@@ -143,7 +149,23 @@ const {
           <p>{{chHacv_voteListData?.voteTitle}}</p>
         </div>
         <div class="col-12">
-
+          <div class="input-group" v-for="(vi,index) in chHacv_voteListData?.voteItem">
+            <label class="input-group-text">{{`${chHacv_voteNum[index]}${t('chHacv.votes')}`}}</label>
+            <div class="form-control vote-context-item">
+              <label>{{vi}}</label>
+              <div class="vote-num-progbar" :style="{
+                'width':`${((chHacv_voteNum[index]??0)/chHacv_getAllVoteNum())*100}%`
+              }"/>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 mt-2">
+          <div class="input-group">
+            <label class="input-group-text">{{t('doHacv.doVoteData-title')}}</label>
+            <textarea type="text" class="form-control" v-model="chHacv_doVoteDataEnc"/>
+            <button class="btn btn-primary" @click="chHacv_doVoteDataEnc_commit()">{{t('chHacv.commitDvdeBtn')}}</button>
+          </div>
+          <div class="alert alert-danger" role="alert" v-show="chHacv_alert2_show">{{t(`chHacv.alert2.${chHacv_alert2_langKey}`)}}</div>
         </div>
       </div>
     </div>
@@ -192,11 +214,7 @@ const {
 </div>
 </template>
 
-<style scoped lang="scss">
-#hacVote{
-  height: calc(100vh - var(--view_margin-top));
-}
-</style>
+<style scoped lang="scss" src="./scss/hacv.scss"/>
 
 <i18n>
 {
@@ -233,6 +251,14 @@ const {
         "nothing": "",
         "vldErr": "投票列表数据错误",
         "pkErr": "密钥错误"
+      },
+      "votes": "票",
+      "commitDvdeBtn": "提交",
+      "alert2": {
+        "nothing": "",
+        "dvdeErr": "投票数据损坏",
+        "dvdeRep": "投票数据重复",
+        "dvdErr": "投票数据错误"
       }
     }
   }
