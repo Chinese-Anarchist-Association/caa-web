@@ -1,0 +1,38 @@
+#hacVote{
+  height: calc(100vh - var(--view_margin-top));
+
+  /*.expl{
+    background-color: var(--bs-secondary-bg);
+    border-radius: var(--bs-border-radius);
+    border: 1px solid var(--bs-border-color);
+    color: var(--bs-secondary-color);
+  }*/
+
+  #start{
+    .to-view-btn{
+      margin-left: .4rem;
+      margin-right: .4rem;
+    }
+  }
+
+  #chHacv{
+    .vote-context-item {
+      overflow: hidden;
+
+      label{
+        z-index: 1;
+        position: relative;
+      }
+      .vote-num-progbar {
+        position: absolute;
+        background-color: var(--bs-tertiary-bg);
+        width: 0;
+        height: 100%;
+        top: 0;
+        left: 0;
+        z-index: 0;
+        transition: width .5s;
+      }
+    }
+  }
+}
