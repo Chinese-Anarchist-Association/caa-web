@@ -1,5 +1,7 @@
-import {defineComponent, h, shallowRef, watch} from "vue";
+import {defineComponent, h, ref, type Ref, shallowRef, watch} from "vue";
 import isTrueCaa from "@/ts/global/isTrueCaa.ts";
+
+export const comIsLoading:Ref<boolean> = ref(false);
 
 //懒加载守卫
 function lazyLoadGuard(loader: () => Promise<{ default: any }>){
@@ -15,7 +17,11 @@ function lazyLoadGuard(loader: () => Promise<{ default: any }>){
                 if (comp.value)
                     return;
 
+                comIsLoading.value=true;
+
                 comp.value = (await loader()).default;
+
+                comIsLoading.value=false;
             }
 
             //初始加载一次
