@@ -73,12 +73,4 @@ section{
       @include text-after_same;
     }*/
   }
-
-  .bor-rad{
-    border: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color);
-    border-radius: var(--bs-border-radius);
-  }
-  .no-rad{
-    border-radius: 0;
-  }
 }
