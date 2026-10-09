@@ -1,10 +1,14 @@
 <script setup lang="ts">
-import navbar from "@/components/navbar/navbar.vue";
-import {ref, type Ref} from "vue";
+//import navbar from "@/components/navbar/navbar.vue";
+import {defineAsyncComponent, ref, type Ref} from "vue";
 import { useHead } from '@unhead/vue';
 import {isServer} from "@/ts/env/ssr.ts";
 import isTrueCaa from "@/ts/global/isTrueCaa.ts";
 import caaMask from "@/ts/App/caaMask.ts";
+//import loading from "@/components/loading/loading.vue";
+
+const navbar=defineAsyncComponent(()=>import('@/components/navbar/navbar.vue'));
+const loading=defineAsyncComponent(()=>import('@/components/loading/loading.vue'));
 
 if (isServer) {
   useHead({
@@ -30,6 +34,7 @@ const {ChessAmateurAssociation,itcaaSwitchHandler}=caaMask();
     <navbar v-on:navbarHeight="viewMtComput"/>
     <div ref="view" id="view">
       <router-view/>
+      <loading/>
     </div>
   </div>
   <div v-else-if="!isTrueCaa">

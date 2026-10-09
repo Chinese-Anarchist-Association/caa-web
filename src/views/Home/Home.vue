@@ -185,6 +185,58 @@ void easterEgg;
       <div class="container">
         <div class="row">
           <div class="col-12 text-center">
+            <h2 data-aos="fade-down">{{t(`${lp}.txt-34`)}}</h2>
+          </div>
+          <div class="col-12">
+            <router-link class="btn btn-primary w-100 h-100 d-flex justify-content-center align-items-center no-rad" :to="{path: '/Library/doc/178'}" data-aos="fade-up">
+              {{t(`${lp}.txt-36`)}}
+            </router-link>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="pt-2rem pb-2rem bg-a overflow-hidden">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center">
+            <h2 data-aos="fade-down">{{t(`${lp}.txt-35`)}}</h2>
+          </div>
+
+          <div class="col-6 col-md-3 mt-1">
+            <router-link class="card h-100 text-decoration-none" data-aos="fade-right" :to="{path: '/Library/doc/177'}">
+              <div class="card-body d-flex justify-content-center align-items-center">
+                <span>177</span>
+              </div>
+            </router-link>
+          </div>
+          <div class="col-6 col-md-3 mt-1">
+            <router-link class="card h-100 text-decoration-none" data-aos="fade-left" :to="{path: '/Library/doc/34'}">
+              <div class="card-body d-flex justify-content-center align-items-center">
+                <span>34</span>
+              </div>
+            </router-link>
+          </div>
+          <div class="col-6 col-md-3 mt-1">
+            <router-link class="card h-100 text-decoration-none" data-aos="fade-right" :to="{path: '/Library/doc/36'}">
+              <div class="card-body d-flex justify-content-center align-items-center">
+                <span>36</span>
+              </div>
+            </router-link>
+          </div>
+          <div class="col-6 col-md-3 mt-1">
+            <router-link class="card h-100 text-decoration-none" data-aos="fade-left" :to="{path: '/Library/doc/52'}">
+              <div class="card-body d-flex justify-content-center align-items-center">
+                <span>52</span>
+              </div>
+            </router-link>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="pt-2rem pb-2rem bg-b overflow-hidden">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center">
             <h2 data-aos="fade-down">{{`${t(`${lp}.txt-32`)}${t(`${lp}.txt-0-0`)}`}}</h2>
           </div>
           <div class="col-12 mt-2">

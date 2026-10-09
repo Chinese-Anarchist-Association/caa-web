@@ -138,6 +138,7 @@ return {
                         '@/views/ChessAmateurAssociation/ChessAmateurAssociation.vue',
                         '@/glob/encImg.ts',
                         'masonry-layout',
+                        '@/components/navbar/navbar.vue',
                     ],
                     //把所有字符串提取到字符串数组里，通过索引调用
                     stringArray: true,
