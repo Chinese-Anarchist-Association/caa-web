@@ -1,10 +1,12 @@
 <script setup lang="ts">
-import navbar from "@/components/navbar/navbar.vue";
-import {ref, type Ref} from "vue";
+//import navbar from "@/components/navbar/navbar.vue";
+import {defineAsyncComponent, ref, type Ref} from "vue";
 import { useHead } from '@unhead/vue';
 import {isServer} from "@/ts/env/ssr.ts";
 import isTrueCaa from "@/ts/global/isTrueCaa.ts";
 import caaMask from "@/ts/App/caaMask.ts";
+
+const navbar=defineAsyncComponent(()=>import('@/components/navbar/navbar.vue'));
 
 if (isServer) {
   useHead({
