@@ -5,6 +5,7 @@ import baseUrl from "@/ts/env/baseUrl.ts";
 import libraryRouter from "@/router/library.router.ts";
 import lazyLoadGuard from "@/utils/router/lazyLoadGuard.ts";
 import blogRouter from "@/router/blog.router.ts";
+import {ref, type Ref} from "vue";
 //import isTrueCaa from "@/ts/global/isTrueCaa.ts";
 
 const router = createRouter({
@@ -113,15 +114,15 @@ const router = createRouter({
         },
     ],
 });
-//此方法无法成功在资源加载前拦截
-/*router.beforeEach((to, _from) => {
-    if (!(isTrueCaa.value===true)){//如果不成立则不加载任何路由
-        console.log('test')
-        if (to.path === '/nothing')//如果已经被拦截，则放行，避免死循环
-            return true;
-        return { path: '/nothing', replace: true };//拦截
-    }
-    return true;
-});*/
+export const chunkIsLoading:Ref<boolean> = ref(false);
+router.beforeEach((to, from) => {
+    if (to.path !== from.path) chunkIsLoading.value=true;
+});
+router.afterEach(() => {
+    chunkIsLoading.value=false;
+});
+router.onError(() => {
+    chunkIsLoading.value=false;
+});
 
 export default router;
