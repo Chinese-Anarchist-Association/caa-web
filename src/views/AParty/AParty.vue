@@ -1,10 +1,20 @@
 <script setup lang="ts">
 import {autoUseI18n} from "@/utils/i18nUtils.ts";
 import {useTitle} from "@vueuse/core";
+import {onMounted, onUnmounted} from "vue";
 
 const {lt:t,gt}=autoUseI18n();
 
 useTitle(`${t('title')} - ${gt('global.name')}`);
+
+
+onMounted(()=>{
+
+});
+
+onUnmounted(()=>{
+
+});
 </script>
 
 <template>
