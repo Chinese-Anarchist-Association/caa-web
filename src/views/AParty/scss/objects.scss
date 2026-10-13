@@ -235,7 +235,7 @@
       left: calc($scene-width / 2 - $anarchist-width / 2);
     }
 
-    --shake-rhythm: .5s;
+    --shake-rhythm: .45s;
     .shake{
       transform-origin: 50% 100%;
       &.s-a{

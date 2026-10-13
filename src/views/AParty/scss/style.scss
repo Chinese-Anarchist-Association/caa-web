@@ -3,4 +3,54 @@
   //background-color: #00149a;
   //width: 100vw;
   //height: calc(100vh - var(--view_margin-top));
+
+  @mixin fullView{
+    height: calc(100vh - var(--view_margin-top));
+    width: 100%;
+  }
+
+  #loadingView{
+    @include fullView;
+
+    @keyframes loading-obj_anim {
+      from{
+        transform: rotate(0deg);
+      }
+      to{
+        transform: rotate(360deg);
+      }
+    }
+    .loading-obj{
+      stroke: #FFFFFF;
+      stroke-width: 3;
+      width: 3rem;
+      height: 3rem;
+
+      animation: loading-obj_anim 1s infinite ease-out;
+    }
+  }
+  #waitView{
+    @include fullView;
+
+    .wait-click{
+      stroke: #FFFFFF;
+      stroke-width: 4;
+      width: 3rem;
+      height: 3rem;
+
+      margin: .4rem .5rem;
+      cursor: pointer;
+    }
+    .wait-click:hover{
+      stroke: red;
+
+      animation: loading-obj_anim .3s infinite linear;
+    }
+  }
+
+  #scene{
+    #func{
+      position: absolute;
+    }
+  }
 }
