@@ -8,7 +8,7 @@ export default (():RouteRecordRaw[]=>{
     if (!md_libraryDocs) {
         docsData.forEach((dd) => {
             rrr.push({
-                path: `/Library/doc/${dd.id}`,
+                path: `/l/doc/${dd.id}`,
                 name: `library_doc-${dd.id}`,
                 component: lazyLoadGuard(() => import('@/views/Library/LibraryDocShow.vue')),
                 meta: {

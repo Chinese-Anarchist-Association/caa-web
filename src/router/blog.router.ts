@@ -6,7 +6,7 @@ export default (():RouteRecordRaw[]=> {
     let rrr: RouteRecordRaw[] = [];
     blogsData.forEach(bd=>{
        rrr.push({
-           path: `/Blog/content/${bd.id}`,
+           path: `/b/content/${bd.id}`,
            name: `blog_ct-${bd.id}`,
            component: lazyLoadGuard(() => import('@/views/Blog/BlogContentView.vue')),
            meta: {
