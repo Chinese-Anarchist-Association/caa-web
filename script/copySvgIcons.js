@@ -20,6 +20,7 @@ const iconsName = [//需要复制的图标名
     'copy',
     'share',
     'fonts',
+    'box-arrow-up-right',
 ];
 const sourceDir = path.resolve(__dirname, '../node_modules/bootstrap-icons/icons');
 const targetDir = path.resolve(__dirname, '../src/assets/_svg/bsi');
