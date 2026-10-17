@@ -11,7 +11,9 @@
             "zh-Hant": "Chino tradicional",
             "es": "Español",
             "ru": "Ruso",
-            "el": "Griego"
+            "el": "Griego",
+            "pt-PT": "Portugués",
+            "id-ID": "Indonesio"
         },
         "theme": {
             "theme-sel": "Tema",
