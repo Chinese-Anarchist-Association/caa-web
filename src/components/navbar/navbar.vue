@@ -182,6 +182,12 @@ onMounted(()=>{
               </li>
             </ul>
           </li>
+          <li class="nav-item col-6 col-lg-auto text-center">
+            <a class="nav-link" aria-current="page" href="https://gyroject.github.io/BlackFlagChina">
+              {{t(`${lp}.bfc`)}}
+              <svg-bsi-box-arrow-up-right width="10" height="10"/>
+            </a>
+          </li>
         </ul>
         <!--<ul class="navbar-nav flex-row flex-wrap nav-1">
           <li class="nav-item py-2 py-lg-1 col-12 col-lg-auto">
