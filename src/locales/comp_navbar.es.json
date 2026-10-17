@@ -2,25 +2,23 @@
     "comp_navbar": {
         "home": "Inicio",
         "aboutUs": "Sobre nosotros",
-        "joinUs": "Únete a nosotros",
-        "motionMatrix": "Matriz de Movimiento",
+        "joinUs": "Únete",
+        "motionMatrix": "Matriz del movimiento",
         "langs": {
-            "lang-sel": "Selección de idioma",
+            "lang-sel": "Idioma",
             "zh-CN": "Chino simplificado",
             "en-US": "Inglés",
             "zh-Hant": "Chino tradicional",
             "es": "Español",
             "ru": "Ruso",
-            "el": "Griego",
-            "pt-PT": "Portugués",
-            "id-ID": "Indonesio"
+            "el": "Griego"
         },
         "theme": {
-            "theme-sel": "Selección de tema",
+            "theme-sel": "Tema",
             "light": "Claro",
             "dark": "Oscuro",
             "auto": "Automático"
         },
-        "ttii": "(La traducción está incompleta)"
+        "ttii": "(Traducción incompleta)"
     }
 }
