@@ -1,5 +1,5 @@
 import {ref, type Ref} from "vue";
-import {sleep} from "@/utils/sleep.ts";
+import sleep from 'sleep';
 import {useCookies} from "@vueuse/integrations/useCookies";
 
 export type ChatFlowContent_ShowKey={

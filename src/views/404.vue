@@ -4,7 +4,7 @@ import {useTitle} from "@vueuse/core";
 import {onMounted, onUnmounted, ref, type Ref} from "vue";
 import seedrandom from "seedrandom";
 import dayjs from "dayjs";
-import {sleep} from "@/utils/sleep.ts";
+import sleep from 'sleep';
 import {isClient} from "@/ts/env/ssr.ts";
 
 const {lt:t,gt}=autoUseI18n();

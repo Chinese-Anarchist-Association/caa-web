@@ -5,7 +5,7 @@ import {useTitle} from "@vueuse/core";
 import {onMounted, onUnmounted, ref, type Ref} from "vue";
 import useGc from "./ts/useGc.ts";
 import GuidedChat from "@/components/guidedChat/guidedChat.vue";
-import {sleep} from "@/utils/sleep.ts";
+import sleep from 'sleep';
 import type {GcCookieData, GcCookieKey} from "@/components/guidedChat/ts/gc.ts";
 
 const {gt:t}=autoUseI18n();

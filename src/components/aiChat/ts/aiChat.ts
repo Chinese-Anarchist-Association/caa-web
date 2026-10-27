@@ -1,5 +1,5 @@
 import {onBeforeUnmount, ref, type Ref} from "vue";
-import {sleep} from "@/utils/sleep.ts";
+import sleep from 'sleep';
 import {type ChatCompletionMessageParam, CreateMLCEngine, MLCEngine} from "@mlc-ai/web-llm";
 import {isDev} from "@/ts/env/packMode.ts";
 
