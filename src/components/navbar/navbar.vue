@@ -249,6 +249,12 @@ const level:Ref<number>=ref(checkLevel());
                 <h6 class="dropdown-header">{{t(`${lp}.langs.lang-sel`)}}</h6>
               </li>
               <li>
+                <button @click="doLangSel('eo-001')" :class="{ 'active': (curLoc=='eo-001') }" class="dropdown-item">
+                  <svg-bsi-check2 :style="(curLoc!='eo-001')?{display: 'none'}:{}" class="bi" width="16" height="16"></svg-bsi-check2>
+                  Esperanto{{(curLoc!='eo-001')?`(${t(`${lp}.langs.eo-001`)})`:''}}
+                </button>
+              </li>
+              <li>
                 <button @click="doLangSel('zh-CN')" :class="{ 'active': (curLoc=='zh-CN') }" class="dropdown-item">
                   <svg-bsi-check2 :style="(curLoc!='zh-CN')?{display: 'none'}:{}" class="bi" width="16" height="16"></svg-bsi-check2>
                   简体中文{{(curLoc!='zh-CN')?`(${t(`${lp}.langs.zh-CN`)})`:''}}<!--{{t(`${lp}.ttii`)/*翻译不完整批注，后续完成翻译后需要手动移除该字样*/}}-->
