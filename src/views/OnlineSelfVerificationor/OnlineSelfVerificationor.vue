@@ -108,6 +108,21 @@ const {
     "decButton": "执行解密",
     "decInput": "密文",
     "decInput_placeholder": "在此输入密文"
+  },
+  "eo-001": {
+    "title": "Reta identiga validigilo",
+    "getEnc": "Generi tujan ĉifritan tekston",
+    "time": "Tempo",
+    "password": "Pasvorto",
+    "pwPlaceholder": "Lasu malplena por uzi la tujan pasvorton",
+    "extraContent": "Aldonita teksto",
+    "extraContent_placeholder": "Aldona teksto por inkluzivi en la ĉifritaĵo, laŭvola",
+    "encButton": "Ruli ĉifradon",
+    "output": "Eligo",
+    "getDec": "Malĉifri tujan ĉifritan tekston",
+    "decButton": "Ruli malĉifradon",
+    "decInput": "Ĉifrita teksto",
+    "decInput_placeholder": "Entajpu la ĉifritan tekston ĉi tie"
   }
 }
 </i18n>

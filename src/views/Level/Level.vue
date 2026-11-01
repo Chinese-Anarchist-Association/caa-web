@@ -98,6 +98,23 @@ function keyInputEnter(){
       "0": "访问等级已更变",
       "1": "密钥错误"
     }
+  },
+  "eo-001": {
+    "title": "Alirpermeso",
+    "level": "Alirnivelo",
+    "lv_": "nivelo",
+    "lv": {
+      "0": "Publika nivelo",
+      "1": "Limigita nivelo",
+      "2": "Privata nivelo",
+      "3": "Konfida nivelo"
+    },
+    "keyInput": "Permesa ŝlosilo",
+    "keyInputEnter": "Akiri permeson",
+    "ki_alert": {
+      "0": "La alirnivelo estis ŝanĝita",
+      "1": "Malĝusta ŝlosilo"
+    }
   }
 }
 </i18n>
