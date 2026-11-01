@@ -1,4 +1,4 @@
-import aealk from 'auto-encrypt-and-level-key/client';
+import aealk from 'auto-encrypt-and-level-key';
 
 const {
     initIsSu,
