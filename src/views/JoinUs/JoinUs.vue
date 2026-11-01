@@ -6,7 +6,7 @@ import GuidedChat from "@/components/guidedChat/guidedChat.vue";
 import {onMounted, onUnmounted, type Ref, ref} from "vue";
 import type {GcCookieData, GcCookieKey} from "@/components/guidedChat/ts/gc.ts";
 import useGc from "@/views/JoinUs/ts/useGc.ts";
-import {sleep} from "@/utils/sleep.ts";
+import sleep from 'sleep';
 
 const {gt:t}=autoUseI18n();
 const lp:string="view_JoinUs";

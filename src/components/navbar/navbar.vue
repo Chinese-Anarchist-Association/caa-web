@@ -7,6 +7,7 @@ import {useCookies} from "@vueuse/integrations/useCookies";
 import isUseCaaMask from "@/ts/env/isUseCaaMask.ts";
 import {isDev} from "@/ts/env/packMode.ts";
 import {isClient} from "@/ts/env/ssr.ts";
+import {checkLevel, getLevelColor} from "@/ts/global/aealk.ts";
 
 const route = useRoute();
 
@@ -124,12 +125,15 @@ onMounted(()=>{
     doFontSel('sys',true);
 });
 //endregion
+
+
+const level:Ref<number>=ref(checkLevel());
 </script>
 
 <template>
   <nav ref="navbar" class="navbar navbar-expand-lg bg-body-tertiary">
     <div class="container-fluid">
-      <router-link class="navbar-brand" :to="{ name: 'home'}" id="navbar-head-btn">
+      <router-link class="navbar-brand" :to="{ name: 'level'}" id="navbar-head-btn" :style="{'color':getLevelColor(level)}">
         <span>C</span>
         <svg-a-anarchy class="svgObj"/>
         <span>A</span>
@@ -162,6 +166,9 @@ onMounted(()=>{
               </li>
               <li class="nav-item col-lg-auto text-center">
                 <router-link class="nav-link" :class="{'active':(curRouteName=='motionMatrix')}" aria-current="page" :to="{ name: 'motionMatrix'}">{{t(`${lp}.motionMatrix`)}}</router-link>
+              </li>
+              <li class="nav-item col-lg-auto text-center">
+                <router-link class="nav-link" :class="{'active':(curRouteName=='levelPage_list')}" aria-current="page" :to="{ name: 'levelPage_list'}">{{t(`${lp}.levelPage_list`)}}</router-link>
               </li>
               <!--<li class="nav-item col-lg-auto text-center">
                 <router-link class="nav-link" :class="{'active':(curRouteName=='llmAi')}" aria-current="page" :to="{ name: 'llmAi'}">{{t(`${lp}.caaAi`)}}</router-link>
@@ -326,7 +333,7 @@ onMounted(()=>{
               </li>
             </ul>
           </li>
-          <li class="nav-item col-6 col-lg-auto d-flex flex-ai-c justify-content-center" v-if="isUseCaaMask==='true'">
+          <li class="nav-item col-6 col-lg-auto d-flex flex-ai-c justify-content-center" v-if="isUseCaaMask==='true' && level>=1">
             <router-link type="button" class="btn btn-link nav-link" :to="{name: 'shareLink',state: {'curLH':(isClient)?getLocationHref():''}}">
               <svg-bsi-share class="bi" width="24" height="24" ></svg-bsi-share>
             </router-link>

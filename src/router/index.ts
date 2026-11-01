@@ -6,6 +6,7 @@ import libraryRouter from "@/router/library.router.ts";
 import lazyLoadGuard from "@/utils/router/lazyLoadGuard.ts";
 import blogRouter from "@/router/blog.router.ts";
 import {ref, type Ref} from "vue";
+import levelPageRouter from "@/router/levelPage.router.ts";
 //import isTrueCaa from "@/ts/global/isTrueCaa.ts";
 
 const router = createRouter({
@@ -99,6 +100,12 @@ const router = createRouter({
             name: 'halfAnonCombineVote',
             component: lazyLoadGuard(()=>import('@/views/HalfAnonCombineVote/HalfAnonCombineVote.vue'))
         },
+        {
+            path: '/le',
+            name: 'level',
+            component: lazyLoadGuard(()=>import('@/views/Level/Level.vue')),
+        },
+        ...levelPageRouter,
 
 
 

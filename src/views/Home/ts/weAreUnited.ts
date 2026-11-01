@@ -1,5 +1,5 @@
 import {onMounted, onUnmounted, ref, type Ref} from "vue";
-import {sleep} from "@/utils/sleep.ts";
+import sleep from 'sleep';
 import seedrandom from 'seedrandom';
 import dayjs from "dayjs";
 import {isClient} from "@/ts/env/ssr.ts";
