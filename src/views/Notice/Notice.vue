@@ -131,7 +131,7 @@ function bigView_click(){
     "title": "公告",
     "title2": "公告栏"
   },
-  "eo": {
+  "eo-001": {
     "title": "Anonco",
     "title2": "Anoncoj"
   }

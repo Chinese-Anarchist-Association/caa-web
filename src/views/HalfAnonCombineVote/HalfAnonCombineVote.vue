@@ -282,7 +282,7 @@ const {
       "total": "总票数："
     }
   },
-  "eo": {
+  "eo-001": {
     "title": "Duon-anonima kunligita voĉdado",
     "explain": "Ekspliko",
     "expl": {

@@ -99,7 +99,7 @@ function keyInputEnter(){
       "1": "密钥错误"
     }
   },
-  "eo": {
+  "eo-001": {
     "title": "Alirpermeso",
     "level": "Alirnivelo",
     "lv_": "nivelo",

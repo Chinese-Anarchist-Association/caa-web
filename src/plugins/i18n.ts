@@ -7,8 +7,8 @@ export const i18n:I18n = createI18n({
     locale: //获取用户cookie存储的语言设置，其次判断用户的浏览器语言，如果都不可用则默认使用en-US
         useCookies().get('locale') ||
         navigator.language ||
-        'en-US'/*'zh-CN'*/,
-    fallbackLocale: ['en-US','zh-CN'],
+        'eo-001'/*'en-US'*//*'zh-CN'*/,
+    fallbackLocale: ['en-US','eo-001','zh-CN'],
     messages: undefined,//留空，后续动态加载
     globalInjection: false,//禁用全局$t
 

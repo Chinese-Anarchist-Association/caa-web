@@ -109,7 +109,7 @@ const {
     "decInput": "密文",
     "decInput_placeholder": "在此输入密文"
   },
-  "eo": {
+  "eo-001": {
     "title": "Reta identiga validigilo",
     "getEnc": "Generi tujan ĉifritan tekston",
     "time": "Tempo",

@@ -66,7 +66,7 @@ async function copyBtn_click(){
   "doWork": "生成链接"
   "output": "链接"
   "explain": "生成一个链接，在有效期内访问可以直接绕过皮套页面。即可不需要做谜题直接解锁，适用于分享。"
-"eo":
+"eo-001":
   "title": "Kunhavigi ligilon"
   "expirationDate": "Valida ĝis"
   "doWork": "Generi ligilon"

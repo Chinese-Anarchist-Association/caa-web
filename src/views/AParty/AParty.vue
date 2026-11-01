@@ -137,7 +137,7 @@ async function start(){
       "clickMe_b": "↑点我↑"
     }
   },
-  "eo": {
+  "eo-001": {
     "title": "Anarkiisma Festivalo",
     "loadingView": {
       "loading": "Ŝarĝado..."

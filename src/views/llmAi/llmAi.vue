@@ -24,7 +24,7 @@ useTitle(`${t('title')} - ${gt('global.name')}`);
   "zh-CN": {
     "title": "CAA人工智能"
   },
-  "eo": {
+  "eo-001": {
     "title": "CAA artefarita inteligenteco"
   }
 }

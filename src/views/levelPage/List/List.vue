@@ -34,7 +34,7 @@ const level:Ref<number>=ref(checkLevel());
     "title": "限制级页面列表",
     "nothing": "你没有权限访问任何页面"
   },
-  "eo": {
+  "eo-001": {
     "title": "Limigita paĝa listo",
     "nothing": "Vi ne havas alirpermeson."
   }

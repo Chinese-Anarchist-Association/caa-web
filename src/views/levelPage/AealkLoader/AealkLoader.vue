@@ -76,7 +76,7 @@ onMounted(async ()=>{
       "5": "未知错误。"
     }
   },
-  "eo": {
+  "eo-001": {
     "title": "Limigita paĝo",
     "status": {
       "0": "Malĉifrado estas en progreso……",

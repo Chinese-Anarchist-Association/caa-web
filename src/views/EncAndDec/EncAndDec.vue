@@ -190,7 +190,7 @@ const {
     "b4096": "4096进制",
     "b20992": "20992进制"
   },
-  "eo": {
+  "eo-001": {
     "title": "Ilo por ĉifrado kaj malĉifrado",
     "encTitle": "Dosiera ĉifrado",
     "decTitle": "Dosiera malĉifrado",

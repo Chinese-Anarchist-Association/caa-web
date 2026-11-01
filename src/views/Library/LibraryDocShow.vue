@@ -368,7 +368,7 @@ function downloadBtn_click(){
     "previewOnline": "Preview Online",
     "initing": "Initializing"
   },
-  "eo": {
+  "eo-001": {
     "title": "Biblioteko",
     "download": "Elŝuti",
     "loading": "Ŝarganta...",
