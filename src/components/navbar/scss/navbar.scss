@@ -48,3 +48,15 @@
     align-items: center;
   }
 }
+
+.lang-menu {
+  max-height: 60vh;
+  overflow-y: scroll;
+
+  .lang-flag {
+    width: calc(3rem * 1.8);
+    height: calc(2rem * 1.8);
+    margin-left: .5rem;
+    margin-right: .1rem;
+  }
+}

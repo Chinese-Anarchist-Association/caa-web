@@ -244,61 +244,70 @@ const level:Ref<number>=ref(checkLevel());
             <button type="button" class="btn btn-link nav-link dropdown-toggle" data-bs-toggle="dropdown">
               <svg-bsi-translate class="bi" width="24" height="24" ></svg-bsi-translate>
             </button>
-            <ul class="dropdown-menu dropdown-menu-end">
+            <ul class="dropdown-menu dropdown-menu-end lang-menu">
               <li>
                 <h6 class="dropdown-header">{{t(`${lp}.langs.lang-sel`)}}</h6>
               </li>
               <li>
                 <button @click="doLangSel('eo-001')" :class="{ 'active': (curLoc=='eo-001') }" class="dropdown-item">
                   <svg-bsi-check2 :style="(curLoc!='eo-001')?{display: 'none'}:{}" class="bi" width="16" height="16"></svg-bsi-check2>
+                  <img class="lang-flag" src="@/assets/svg/flags/eo.svg" alt="" loading="lazy" decoding="async"/>
                   Esperanto{{(curLoc!='eo-001')?`(${t(`${lp}.langs.eo-001`)})`:''}}
                 </button>
               </li>
               <li>
                 <button @click="doLangSel('zh-CN')" :class="{ 'active': (curLoc=='zh-CN') }" class="dropdown-item">
                   <svg-bsi-check2 :style="(curLoc!='zh-CN')?{display: 'none'}:{}" class="bi" width="16" height="16"></svg-bsi-check2>
+                  <img class="lang-flag" src="@/assets/svg/flags/cn.svg" alt="" loading="lazy" decoding="async"/>
                   简体中文{{(curLoc!='zh-CN')?`(${t(`${lp}.langs.zh-CN`)})`:''}}<!--{{t(`${lp}.ttii`)/*翻译不完整批注，后续完成翻译后需要手动移除该字样*/}}-->
                 </button>
               </li>
               <li>
                 <button @click="doLangSel('en-US')" :class="{ 'active': (curLoc=='en-US') }" class="dropdown-item">
                   <svg-bsi-check2 :style="(curLoc!='en-US')?{display: 'none'}:{}" class="bi" width="16" height="16"></svg-bsi-check2>
+                  <img class="lang-flag" src="@/assets/svg/flags/us.svg" alt="" loading="lazy" decoding="async"/>
                   English{{(curLoc!='en-US')?`(${t(`${lp}.langs.en-US`)})`:''}}
                 </button>
               </li>
               <li>
                 <button @click="doLangSel('zh-Hant')" :class="{ 'active': (curLoc=='zh-Hant') }" class="dropdown-item">
                   <svg-bsi-check2 :style="(curLoc!='zh-Hant')?{display: 'none'}:{}" class="bi" width="16" height="16"></svg-bsi-check2>
+                  <img class="lang-flag" src="@/assets/svg/flags/tw.svg" alt="" loading="lazy" decoding="async"/>
                   繁體中文{{(curLoc!='zh-Hant')?`(${t(`${lp}.langs.zh-Hant`)})`:''}}
                 </button>
               </li>
               <li>
                 <button @click="doLangSel('es')" :class="{ 'active': (curLoc=='es') }" class="dropdown-item">
                   <svg-bsi-check2 :style="(curLoc!='es')?{display: 'none'}:{}" class="bi" width="16" height="16"></svg-bsi-check2>
+                  <img class="lang-flag" src="@/assets/svg/flags/es.svg" alt="" loading="lazy" decoding="async"/>
                   Español{{(curLoc!='es')?`(${t(`${lp}.langs.es`)})`:''}}
                 </button>
               </li>
               <li>
                 <button @click="doLangSel('ru')" :class="{ 'active': (curLoc=='ru') }" class="dropdown-item">
                   <svg-bsi-check2 :style="(curLoc!='ru')?{display: 'none'}:{}" class="bi" width="16" height="16"></svg-bsi-check2>
+                  <img class="lang-flag" src="@/assets/svg/flags/ru.svg" alt="" loading="lazy" decoding="async"/>
                   русский{{(curLoc!='ru')?`(${t(`${lp}.langs.ru`)})`:''}}
                 </button>
               </li>
               <li>
                 <button @click="doLangSel('pt-PT')" :class="{ 'active': (curLoc=='pt-PT') }" class="dropdown-item">
                   <svg-bsi-check2 :style="(curLoc!='pt-PT')?{display: 'none'}:{}" class="bi" width="16" height="16"></svg-bsi-check2>
+                  <img class="lang-flag" src="@/assets/svg/flags/pt.svg" alt="" loading="lazy" decoding="async"/>
                   Português{{(curLoc!='pt-PT')?`(${t(`${lp}.langs.pt-PT`)})`:''}}
                 </button>
               </li>
               <li>
                 <button @click="doLangSel('el')" :class="{ 'active': (curLoc=='el') }" class="dropdown-item">
                   <svg-bsi-check2 :style="(curLoc!='el')?{display: 'none'}:{}" class="bi" width="16" height="16"></svg-bsi-check2>
+                  <img class="lang-flag" src="@/assets/svg/flags/gr.svg" alt="" loading="lazy" decoding="async"/>
                   Ελληνικά{{(curLoc!='el')?`(${t(`${lp}.langs.el`)})`:''}}
                 </button>
               </li>
               <li>
                 <button @click="doLangSel('id-ID')" :class="{ 'active': (curLoc=='id-ID') }" class="dropdown-item">
                   <svg-bsi-check2 :style="(curLoc!='id-ID')?{display: 'none'}:{}" class="bi" width="16" height="16"></svg-bsi-check2>
+                  <img class="lang-flag" src="@/assets/svg/flags/id.svg" alt="" loading="lazy" decoding="async"/>
                   Bahasa Indonesia{{(curLoc!='id-ID')?`(${t(`${lp}.langs.id-ID`)})`:''}}
                 </button>
               </li>
