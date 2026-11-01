@@ -99,6 +99,11 @@ const router = createRouter({
             name: 'halfAnonCombineVote',
             component: lazyLoadGuard(()=>import('@/views/HalfAnonCombineVote/HalfAnonCombineVote.vue'))
         },
+        {
+            path: '/le',
+            name: 'level',
+            component: lazyLoadGuard(()=>import('@/views/Level/Level.vue')),
+        },
 
 
 

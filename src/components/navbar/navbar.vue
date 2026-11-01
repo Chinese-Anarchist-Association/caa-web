@@ -7,6 +7,7 @@ import {useCookies} from "@vueuse/integrations/useCookies";
 import isUseCaaMask from "@/ts/env/isUseCaaMask.ts";
 import {isDev} from "@/ts/env/packMode.ts";
 import {isClient} from "@/ts/env/ssr.ts";
+import {checkLevel, getLevelColor} from "@/ts/global/aealk.ts";
 
 const route = useRoute();
 
@@ -129,7 +130,7 @@ onMounted(()=>{
 <template>
   <nav ref="navbar" class="navbar navbar-expand-lg bg-body-tertiary">
     <div class="container-fluid">
-      <router-link class="navbar-brand" :to="{ name: 'home'}" id="navbar-head-btn">
+      <router-link class="navbar-brand" :to="{ name: 'level'}" id="navbar-head-btn" :style="{'color':getLevelColor(checkLevel())}">
         <span>C</span>
         <svg-a-anarchy class="svgObj"/>
         <span>A</span>
