@@ -17,5 +17,7 @@ src/views/Library/json/_remote
 src/views/Blog/json/_remote
 src/_@types
 
+public/aealk
+
 script/tools/input
 script/tools/output
