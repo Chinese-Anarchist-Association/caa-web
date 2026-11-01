@@ -367,6 +367,23 @@ function downloadBtn_click(){
     "notSupport": "Not support.",
     "previewOnline": "Preview Online",
     "initing": "Initializing"
+  },
+  "eo": {
+    "title": "Biblioteko",
+    "download": "Elŝuti",
+    "loading": "Ŝarganta...",
+    "error": "Ŝargo malsukcesis",
+    "notSupport": "Ne subtenas reta antaŭrigardo por ĉi tiu dosiero",
+    "previewOnline": "Reta antaŭrigardo",
+    "initing": "Inicialigado",
+    "total": "Tuta grandeco：",
+    "transferred": "Jam ŝargita：",
+    "remaining": "Restanta：",
+    "speed": "Rapideco：",
+    "eta": "Restanta tempo：",
+    "percentage": "Progreso：",
+    "isEnc": "(ĉifrita dokumento)",
+    "fileNumber": "Nombro da dosieroj："
   }
 }
 </i18n>

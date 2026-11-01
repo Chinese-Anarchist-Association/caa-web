@@ -62,6 +62,9 @@ const dtData=computed(():btfpPath[]=>{//将所有文档数据整理后传递至�
   },
   "en-US": {
     "title": "Library"
+  },
+  "eo": {
+    "title": "Biblioteko"
   }
 }
 </i18n>

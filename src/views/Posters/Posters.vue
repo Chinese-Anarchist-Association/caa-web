@@ -87,6 +87,9 @@ onUnmounted(()=>{
   },
   "en-US": {
     "title": "Posters"
+  },
+  "eo": {
+    "title": "Afiŝoj"
   }
 }
 </i18n>

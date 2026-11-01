@@ -281,6 +281,56 @@ const {
       },
       "total": "总票数："
     }
+  },
+  "eo": {
+    "title": "Duon-anonima kunligita voĉdado",
+    "explain": "Ekspliko",
+    "expl": {
+      "0": "Ilo por duon-anonima, malcentralizita voĉdado helpata de babilplatformo. Dum la voĉdado, la voĉdonantoj ne povas scii la elektojn de la aliaj voĉdonantoj. Post la voĉdado, ĉiuj voĉdonantoj povas kontroli la rezultojn.",
+      "1": "Uzinstrukcio: unue la kreinto kreas la voĉdonon. Post kompletigo, li ricevas la “voĉdada listodato” kaj la “ŝlosilon”. La ŝlosilo devas resti privata dum la voĉdado, kaj la “voĉdada listodato” estas publikigita por la partoprenantoj, por ke ili povu voĉdoni."
+    },
+    "createViewBtn": "Krei voĉdonon",
+    "checkViewBtn": "Kontroli voĉdonon",
+    "doViewBtn": "Voĉdoni",
+    "crHacv": {
+      "item-index": "Voĉdada opcio-",
+      "add": "Aldoni voĉdan opcion",
+      "item-remove": "Forigi",
+      "lang": {
+        "0": "Nova voĉdado-"
+      },
+      "run": "Krei voĉdan liston",
+      "prKey-title": "Ŝlosilo",
+      "voteListData-title": "Voĉdada listodato",
+      "toCheckViewBtn": "Kontroli voĉdonon",
+      "voteTitle-title": "Titolo de la voĉdado"
+    },
+    "doHacv": {
+      "readDataBtn": "Komenci voĉdoni",
+      "alert": {
+        "nothing": "",
+        "readFail": "La voĉdada listodato estas malvalida"
+      },
+      "doVoteBtn": "Voĉdoni",
+      "doVoteData-title": "Voĉdada datumoj"
+    },
+    "chHacv": {
+      "checkDataBtn": "Komenci kontroli voĉdonon",
+      "alert": {
+        "nothing": "",
+        "vldErr": "La voĉdada listodato estas malvalida",
+        "pkErr": "La ŝlosilo estas malvalida"
+      },
+      "votes": "voĉoj",
+      "commitDvdeBtn": "Sendi",
+      "alert2": {
+        "nothing": "",
+        "dvdeErr": "La voĉdada datumo estas difektita",
+        "dvdeRep": "La voĉdada datumo estas ripetita",
+        "dvdErr": "La voĉdada datumo estas malvalida"
+      },
+      "total": "Entute: "
+    }
   }
 }
 </i18n>

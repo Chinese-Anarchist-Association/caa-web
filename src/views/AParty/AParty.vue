@@ -136,6 +136,18 @@ async function start(){
       "clickMe_r": "←点我",
       "clickMe_b": "↑点我↑"
     }
+  },
+  "eo": {
+    "title": "Anarkiisma Festivalo",
+    "loadingView": {
+      "loading": "Ŝarĝado..."
+    },
+    "waitView": {
+      "clickMe_t": "↓Klaku min↓",
+      "clickMe_l": "Klaku min→",
+      "clickMe_r": "←Klaku min",
+      "clickMe_b": "↑Klaku min↑"
+    }
   }
 }
 </i18n>
