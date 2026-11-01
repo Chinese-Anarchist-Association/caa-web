@@ -125,12 +125,15 @@ onMounted(()=>{
     doFontSel('sys',true);
 });
 //endregion
+
+
+const level:Ref<number>=ref(checkLevel());
 </script>
 
 <template>
   <nav ref="navbar" class="navbar navbar-expand-lg bg-body-tertiary">
     <div class="container-fluid">
-      <router-link class="navbar-brand" :to="{ name: 'level'}" id="navbar-head-btn" :style="{'color':getLevelColor(checkLevel())}">
+      <router-link class="navbar-brand" :to="{ name: 'level'}" id="navbar-head-btn" :style="{'color':getLevelColor(level)}">
         <span>C</span>
         <svg-a-anarchy class="svgObj"/>
         <span>A</span>
@@ -330,7 +333,7 @@ onMounted(()=>{
               </li>
             </ul>
           </li>
-          <li class="nav-item col-6 col-lg-auto d-flex flex-ai-c justify-content-center" v-if="isUseCaaMask==='true'">
+          <li class="nav-item col-6 col-lg-auto d-flex flex-ai-c justify-content-center" v-if="isUseCaaMask==='true' && level>=1">
             <router-link type="button" class="btn btn-link nav-link" :to="{name: 'shareLink',state: {'curLH':(isClient)?getLocationHref():''}}">
               <svg-bsi-share class="bi" width="24" height="24" ></svg-bsi-share>
             </router-link>
