@@ -152,6 +152,20 @@ onMounted(async ()=>{
     "title": "Blog",
     "loading": "Loading...",
     "error": "Error."
+  },
+  "eo-001": {
+    "title": "Blogo",
+    "loading": "Ŝarĝante...",
+    "error": "Ŝarĝado malsukcesis",
+    "total": "Tuta grandeco: ",
+    "transferred": "Jam ŝargita: ",
+    "remaining": "Restanta: ",
+    "speed": "Rapideco: ",
+    "eta": "Restanta tempo: ",
+    "percentage": "Progreso: ",
+    "creationTime": "Krea tempo: ",
+    "lastModificationTime": "Lasta modifo: ",
+    "author": "Aŭtoro: "
   }
 }
 </i18n>
