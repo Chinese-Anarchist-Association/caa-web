@@ -37,6 +37,9 @@ const router = createRouter({
             path: '/j',
             name: 'joinUs',
             component: lazyLoadGuard(() => import('@/views/JoinUs/JoinUs.vue')),
+            meta:{
+                opt_hideFooter: true,
+            }
         },
         {
             path: '/mm',
@@ -58,6 +61,9 @@ const router = createRouter({
             path: '/b',
             name: 'blog',
             component: lazyLoadGuard(()=>import('@/views/Blog/Blog.vue')),
+            meta:{
+                opt_hideFooter: true,//暂时禁用页脚，目前页脚在该页面上存在问题。以后修复
+            }
         },
         ...blogRouter(),
         {
@@ -69,11 +75,17 @@ const router = createRouter({
             path:'/h/ap',//path:'/hidden/AParty',
             name: 'aParty',
             component: lazyLoadGuard(()=>import('@/views/AParty/AParty.vue')),
+            meta:{
+                opt_hideFooter: true,
+            }
         },
         {
             path: '/p',
             name: 'posters',
             component: lazyLoadGuard(()=>import('@/views/Posters/Posters.vue')),
+            meta:{
+                opt_hideFooter: true,//暂时禁用页脚，目前页脚在该页面上存在问题。以后修复
+            }
         },
         {
             path: '/sl',
@@ -84,16 +96,25 @@ const router = createRouter({
             path: '/aya',
             name: 'areYouAn',
             component: lazyLoadGuard(()=>import('@/views/AreYouAn/AreYouAn.vue')),
+            meta:{
+                opt_hideFooter: true,
+            }
         },
         {
             path: '/n',
             name: 'notice',
             component: lazyLoadGuard(()=>import('@/views/Notice/Notice.vue')),
+            meta:{
+                opt_hideFooter: true,//暂时禁用页脚，目前页脚在该页面上存在问题。以后修复
+            }
         },
         {
             path: '/ai',
             name: 'llmAi',
             component: lazyLoadGuard(()=>import('@/views/llmAi/llmAi.vue')),
+            meta:{
+                opt_hideFooter: true,
+            }
         },
         {
             path: '/hacv',

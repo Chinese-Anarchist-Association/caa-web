@@ -28,6 +28,7 @@ const {lt:t}=autoUseI18n();
   height: 100%;
   background-color: rgba(var(--bs-body-bg-rgb),.5);
   padding-top: var(--view_margin-top);
+  z-index: 100;
 
   @keyframes rotateObj_anim {
     from{
