@@ -38,6 +38,9 @@ export default defineConfig(({}) =>{
 return {
     //base: './',//使用相对路径
     base: baseUrl_get(env),//baseUrl,
+    define:{
+        'import.meta.env.VITE_BUILD_TIME': JSON.stringify(new Date().toISOString()),
+    },
     plugins: [
         vue(),
         VueI18nPlugin({
