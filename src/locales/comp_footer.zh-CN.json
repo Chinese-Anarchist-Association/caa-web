@@ -1,0 +1,10 @@
+{
+  "comp_footer": {
+    "site": {
+      "title": "当前站点：",
+      "source": "原站点",
+      "mirror": "镜像站点",
+      "num": "-"
+    }
+  }
+}
