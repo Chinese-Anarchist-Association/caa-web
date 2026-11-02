@@ -61,7 +61,7 @@ jobs:
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v4
         with:
-          github_token: ${{ secrets.CAA_WEB_MIRROR_RW }}
+          personal_token: ${{ secrets.CAA_WEB_MIRROR_RW }}
           external_repository: Chinese-Anarchist-Association/caa-web_mirror
           publish_dir: ./dist
           publish_branch: main
