@@ -41,7 +41,7 @@ void weAreUnitedContainer;//消除构建报错TS6133
           <div class="col-12 col-md-6 mt-2"><h2>{{t(`${lp}.whoTitle`)}}</h2><p class="general-text">{{t(`${lp}.who`)}}</p></div>
           <div class="col-12 col-md-6 mt-2"><h2>{{t(`${lp}.claimTitle`)}}</h2><p class="general-text">{{t(`${lp}.claim`)}}</p></div>
           <div class="col-12 col-md-6 mt-2"><h2>{{t(`${lp}.workTitle`)}}</h2><p class="general-text">{{t(`${lp}.work`)}}</p>
-            <a class="btn btn-primary" href="https://blackflagchina.notion.site" target="_blank" rel="noopener">{{t(`${lp}.bfcBtn`)}} ↗</a></div>
+            <a class="btn btn-primary" href="https://blackflagchina.notion.site/BlackFlagChina-3ded0e286c55802abdfeea7dc2a14b32" target="_blank" rel="noopener">{{t(`${lp}.bfcBtn`)}} ↗</a></div>
           <div class="col-12 col-md-6 mt-2"><h2>{{t(`${lp}.joinTitle`)}}</h2><p class="general-text">{{t(`${lp}.join`)}}</p>
             <router-link class="btn btn-primary" :to="{name:'joinUs'}">{{t(`${lp}.txt-31`)}}</router-link></div>
         </div>
