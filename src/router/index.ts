@@ -2,9 +2,7 @@ import {createRouter, createWebHashHistory,createMemoryHistory , createWebHistor
 import renderMode from "@/ts/env/renderMode.ts";
 import {isServer} from "@/ts/env/ssr.ts";
 import baseUrl from "@/ts/env/baseUrl.ts";
-import libraryRouter from "@/router/library.router.ts";
 import lazyLoadGuard from "@/utils/router/lazyLoadGuard.ts";
-import blogRouter from "@/router/blog.router.ts";
 import {ref, type Ref} from "vue";
 import levelPageRouter from "@/router/levelPage.router.ts";
 //import isTrueCaa from "@/ts/global/isTrueCaa.ts";
@@ -49,9 +47,8 @@ const router = createRouter({
         {
             path: '/l',
             name: 'library',
-            component: lazyLoadGuard(() => import('@/views/Library/Library.vue')),
+            component: lazyLoadGuard(()=>import('@/views/BfcRedirect/BfcRedirect.vue')),
         },
-        ...libraryRouter(),
         {
             path: '/ead',
             name: 'encAndDec',
@@ -60,12 +57,11 @@ const router = createRouter({
         {
             path: '/b',
             name: 'blog',
-            component: lazyLoadGuard(()=>import('@/views/Blog/Blog.vue')),
+            component: lazyLoadGuard(()=>import('@/views/BfcRedirect/BfcRedirect.vue')),
             meta:{
                 opt_hideFooter: true,//暂时禁用页脚，目前页脚在该页面上存在问题。以后修复
             }
         },
-        ...blogRouter(),
         {
             path: '/osv',
             name: 'onlineSelfVerificationor',
@@ -82,7 +78,7 @@ const router = createRouter({
         {
             path: '/p',
             name: 'posters',
-            component: lazyLoadGuard(()=>import('@/views/Posters/Posters.vue')),
+            component: lazyLoadGuard(()=>import('@/views/BfcRedirect/BfcRedirect.vue')),
             meta:{
                 opt_hideFooter: true,//暂时禁用页脚，目前页脚在该页面上存在问题。以后修复
             }
@@ -103,7 +99,7 @@ const router = createRouter({
         {
             path: '/n',
             name: 'notice',
-            component: lazyLoadGuard(()=>import('@/views/Notice/Notice.vue')),
+            component: lazyLoadGuard(()=>import('@/views/BfcRedirect/BfcRedirect.vue')),
             meta:{
                 opt_hideFooter: true,//暂时禁用页脚，目前页脚在该页面上存在问题。以后修复
             }
@@ -130,6 +126,8 @@ const router = createRouter({
 
 
 
+        {path:'/l/:pathMatch(.*)*',name:'libraryOld',component:lazyLoadGuard(()=>import('@/views/BfcRedirect/BfcRedirect.vue'))},
+        {path:'/b/:pathMatch(.*)*',name:'blogOld',component:lazyLoadGuard(()=>import('@/views/BfcRedirect/BfcRedirect.vue'))},
         {
             path: '/404',//使预渲染工具构建一个404.html以供github page使用
             name: '404',
