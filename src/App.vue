@@ -4,11 +4,14 @@ import {computed, defineAsyncComponent, ref, type Ref} from "vue";
 import { useHead } from '@unhead/vue';
 import {isServer} from "@/ts/env/ssr.ts";
 import {useRoute} from "vue-router";
+import {loadGlobalLocale} from "@/utils/i18nUtils.ts";
 //import loading from "@/components/loading/loading.vue";
 
 const navbar=defineAsyncComponent(()=>import('@/components/navbar/navbar.vue'));
 const appFooter=defineAsyncComponent(()=>import('@/components/footer/footer.vue'));
 const loading=defineAsyncComponent(()=>import('@/components/loading/loading.vue'));
+
+loadGlobalLocale();
 
 if (isServer) {
   useHead({
