@@ -223,6 +223,11 @@ return {
             ],
         },*/
     },
+    ssr: {
+        // jsencrypt 等浏览器加密库在 SSG 预渲染时由打包器处理，
+        // 避免 Node 直接加载其 ESM 入口时找不到内部模块。
+        noExternal: ['jsencrypt', 'auto-encrypt-and-level-key'],
+    },
     ssgOptions: renderMode=='ssg' ? {
         onFinished() {
             {
