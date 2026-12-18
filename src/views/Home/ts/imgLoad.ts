@@ -5,8 +5,6 @@ import defPw from "@/json/defPw.json";
 
 export default function (){
     const allImgs:string[]=[
-        encImg['/src/assets/img/logo/caa_transparentBackground.gif.enc'] as string,
-        encImg['/src/assets/img/logo/caa_onlyIcon.png.enc'] as string,
         ...(()=>{
             const output:string[]=[];
             for (let i=1;i<=4;i++){

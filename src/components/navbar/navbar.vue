@@ -115,17 +115,13 @@ onMounted(()=>{
 //endregion
 
 
-const level:Ref<number>=ref(0);
-function getLevelColor(lv:number){return ['white','green','blue','red'][lv] ?? 'white';}
 </script>
 
 <template>
   <nav ref="navbar" class="navbar navbar-expand-lg bg-body-tertiary">
     <div class="container-fluid">
-      <router-link class="navbar-brand" :to="{ name: 'home'}" id="navbar-head-btn" :style="{'color':getLevelColor(level)}">
-        <span>C</span>
-        <svg-a-anarchy class="svgObj"/>
-        <span>A</span>
+      <router-link class="navbar-brand" :to="{ name: 'home'}" id="navbar-head-btn" aria-label="Chinese Anarchist Association">
+        <img class="caa-logo-nav" src="@/assets/img/logo/caa-logo.svg" alt="中国无政府主义协会 Chinese Anarchist Association"/>
       </router-link>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
