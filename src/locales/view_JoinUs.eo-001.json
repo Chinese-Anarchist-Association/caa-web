@@ -1,0 +1,33 @@
+{
+  "view_JoinUs": {
+    "title": "Aliĝu al ni",
+    "gc": {
+      "yes": "Jes",
+      "no": "Ne",
+      "txt-0": "Saluton. Antaŭ aliĝo, mi ŝatus demandi kelkajn demandojn.",
+      "txt-10": "Ĉu vi estas policano?",
+      "txt-11": "Komprenite.",
+      "txt-1": "Ĉu vi estas el Ĉinio?",
+      "txt-2": "Mi komprenas. Kiom vi scias pri anarkiismo?",
+      "txt-3": "Mi scias pri anarkiismo",
+      "txt-4": "Mi ne multe scias pri ĝi",
+      "txt-5": "Ne gravas, vi ne bezonas kompreni nian tutan teorion tuj.",
+      "txt-6": "Kiel estas via vivo nun?",
+      "txt-7": "Mi estas sufiĉe kontenta pri mia vivo",
+      "txt-8": "Ne bone, mi estas malkontenta pri mia vivo",
+      "txt-9": "Mi komprenas.",
+      "txt-12": "Ni taksos vian peton kaj informos vin se aprobita.",
+      "txt-13": "Ĉu vi pensis pri ĉi tio?",
+      "txt-14": "Ĉu vi sentas vin perdita pri la estonteco? Ĉu vi spertas la maljuston de la socio? Laborante ĝis noktomezo por mizera salajro; post longa studado, laboro estas pli malfacila ol ekzamenoj; kurante malespere, sed la trako mem estas klinita. Neniu demandas kiel vi volas vivi; ili nur diras kiel vi devas.",
+      "txt-15": "Tiuj supre neniam zorgis pri vi, kial atendi ke ili savos vin? Neniu naskiĝis por esti tiel traktata, kaj neniu naskiĝis por komandi vin. Vi ne bezonas ies aprobon por vivi kiel homo. Fariĝu anarkiisto: adoru neniun potencon, atendu neniun favoron, kredu je vi mem kaj unu je la alia.",
+      "txt-23": "Pripensu ĝin.",
+      "txt-16": "Nun mi prezentos nin",
+      "txt-17": "Post aliĝo, vi ne bezonas tuj preni laboron. Komencu per legado, diskutado kaj malgranda projekto. Foliumu la publikajn materialojn ĉe Nigra Flago Ĉinio. Aliĝu al la publika XMPP-grupo. Laŭ viaj interesoj kaj tempo, vi povas helpi pri tradukado, arkivado, verkado, dezajno aŭ teknika laboro. Post longtempa partopreno, vi povas lerni pli pri niaj projektoj kaj interna kunlaboro. Notu: ni havas neniujn eksterretajn agadojn kaj ne demandas personajn informojn; QQ ne estas uzata por organiza laboro, kunlaboro okazas per XMPP.",
+      "txt-21": "Do, ĉu vi pretas aliĝi al ni?",
+      "txt-18": "Bonvenon al nia publika XMPP-diskutgrupo:",
+      "txt-19": "{'xmpp:caa@conference.conversations.im?join'}",
+      "txt-22": "Bone, mi komprenas.",
+      "txt-20": "Nia konversacio finiĝas ĉi tie."
+    }
+  }
+}

@@ -1,5 +1,33 @@
 {
   "view_JoinUs": {
-    "title": "Join Us"
+    "title": "Join Us",
+    "gc": {
+      "yes": "Yes",
+      "no": "No",
+      "txt-0": "Hello. Before joining, I would like to ask a few questions.",
+      "txt-10": "Are you a cop?",
+      "txt-11": "Understood.",
+      "txt-1": "Are you from China?",
+      "txt-2": "I see. How much do you know about anarchism?",
+      "txt-3": "I know about anarchism",
+      "txt-4": "I don't know much about it",
+      "txt-5": "No problem, you don't need to understand all our theory at once.",
+      "txt-6": "How is your life at the moment?",
+      "txt-7": "I'm fairly satisfied with my life",
+      "txt-8": "Not good, I'm dissatisfied with my life",
+      "txt-9": "I understand.",
+      "txt-12": "We will assess your request and notify you if approved.",
+      "txt-13": "Have you thought about these things?",
+      "txt-14": "Still lost about the future? Feeling the injustice of society? Talented but with nowhere to use it? Overtime until midnight for meagre pay; after grinding through education, jobs are harder than exams; running desperately, yet the track itself is tilted. No one asks how you want to live; they only tell you how you must.",
+      "txt-15": "Those on high never cared about you, so why wait for them to save you? No one is born to be treated this way, and no one is born to command you. You don't need anyone's approval to live like a human being. Become an anarchist: worship no power, wait for no favours, believe in yourself and in each other.",
+      "txt-23": "Think it over.",
+      "txt-16": "Now let me introduce us",
+      "txt-17": "After joining, you do not need to take on work immediately. Start with reading, discussion and a small project. Browse our public materials at Black Flag China to understand our basic direction. Join the public XMPP group to talk with other participants and supporters. Depending on your interests and time, you can help with translation, archiving, writing, design or technical work. After long-term participation, you can learn more about our projects, ways of working and internal collaboration. Note: we have no offline activities and do not ask for personal information such as age or location; QQ is not used for organisational work, collaboration happens on XMPP.",
+      "txt-21": "So, are you ready to join us?",
+      "txt-18": "Welcome to our public XMPP discussion group:",
+      "txt-19": "{'xmpp:caa@conference.conversations.im?join'}",
+      "txt-22": "OK, I understand.",
+      "txt-20": "Our conversation ends here."
+    }
   }
 }

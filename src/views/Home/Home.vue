@@ -225,6 +225,5 @@ void weAreUnitedContainer;//消除构建报错TS6133
 <style scoped lang="scss" src="@/assets/scss/color/view/Home.scss"></style>
 <style scoped lang="scss" src="./scss/Home.scss"></style>
 <style scoped lang="scss" src="./scss/weAreUnited.scss"></style>
-<style scoped lang="scss" src="./scss/easterEgg.scss"/>
 
 <style scoped lang="css" src="aos/dist/aos.css"></style>
