@@ -1,46 +1,47 @@
 {
-    "comp_navbar": {
-        "home": "主页",
-        "aboutUs": "关于我们",
-        "joinUs":"加入我们",
-        "motionMatrix": "运动矩阵",
-        "library": "图书馆",
-        "blog": "博客",
-        "encAndDec": "加解密工具",
-        "onlineSelfVerificationor": "网络身份验证器",
-        "posters": "海报",
-        "notice": "公告",
-        "anonymousSecureCommunication": "匿名安全通信",
-        "tools": "工具",
-        "other": "其它",
-        "caaAi": "CAA人工智能",
-        "halfAnonCombineVote": "半匿名联合投票",
-        "bfc": "黑棋中国网",
-        "levelPage_list": "限制级页面",
-        "langs": {
-            "lang-sel": "语言选择",
-            "zh-CN": "简体中文",
-            "en-US": "英语",
-            "zh-Hant": "繁体中文",
-            "es": "西班牙语",
-            "ru": "俄语",
-            "el": "希腊语",
-            "pt-PT": "葡萄牙语",
-            "id-ID": "印尼语",
-            "eo-001": "世界语"
-        },
-        "theme": {
-            "theme-sel": "主题选择",
-            "light": "浅色",
-            "dark": "深色",
-            "auto": "自动"
-        },
-        "ttii": "（翻译不完整）",
-        "fonts": {
-            "font-sel": "字体选择",
-            "font-sel-ps": "字体将会在加载完毕后显示",
-            "sys": "系统字体",
-            "lofinia": "洛凡尼亚字体（不完整）"
-        }
-    }
+  "comp_navbar": {
+    "home": "主页",
+    "aboutUs": "关于我们",
+    "joinUs": "加入我们",
+    "motionMatrix": "运动矩阵",
+    "library": "图书馆",
+    "blog": "博客",
+    "encAndDec": "加解密工具",
+    "onlineSelfVerificationor": "网络身份验证器",
+    "posters": "海报",
+    "notice": "公告",
+    "anonymousSecureCommunication": "匿名安全通信",
+    "tools": "工具",
+    "other": "其它",
+    "caaAi": "CAA人工智能",
+    "halfAnonCombineVote": "半匿名联合投票",
+    "bfc": "黑旗中国网",
+    "levelPage_list": "限制级页面",
+    "langs": {
+      "lang-sel": "语言选择",
+      "zh-CN": "简体中文",
+      "en-US": "英语",
+      "zh-Hant": "繁体中文",
+      "es": "西班牙语",
+      "ru": "俄语",
+      "el": "希腊语",
+      "pt-PT": "葡萄牙语",
+      "id-ID": "印尼语",
+      "eo-001": "世界语"
+    },
+    "theme": {
+      "theme-sel": "主题选择",
+      "light": "浅色",
+      "dark": "深色",
+      "auto": "自动"
+    },
+    "ttii": "（翻译不完整）",
+    "fonts": {
+      "font-sel": "字体选择",
+      "font-sel-ps": "字体将会在加载完毕后显示",
+      "sys": "系统字体",
+      "lofinia": "洛凡尼亚字体（不完整）"
+    },
+    "contact": "联系"
+  }
 }

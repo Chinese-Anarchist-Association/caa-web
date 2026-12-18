@@ -1,46 +1,47 @@
 {
-    "comp_navbar": {
-        "home": "Hejmpaĝo",
-        "aboutUs": "Pri ni",
-        "joinUs": "Aliĝu al ni",
-        "motionMatrix": "Movada matrico",
-        "library": "Biblioteko",
-        "blog": "Blogo",
-        "encAndDec": "Ĉifrado/malĉifrado ilo",
-        "onlineSelfVerificationor": "Reta memverigo",
-        "posters": "Afiŝoj",
-        "notice": "Anoncoj",
-        "anonymousSecureCommunication": "Noma sekura komunikado",
-        "tools": "Iloj",
-        "other": "Aliaj",
-        "caaAi": "CAA artefarita inteligenteco",
-        "halfAnonCombineVote": "Duonanonima kunvoĉdono",
-        "bfc": "BFC",
-        "levelPage_list": "Limigita paĝo",
-        "langs": {
-            "lang-sel": "Lingva elekto",
-            "zh-CN": "Simpligita ĉina",
-            "en-US": "La angla",
-            "zh-Hant": "Tradicia ĉina",
-            "es": "La hispana",
-            "ru": "La rusa",
-            "el": "La greka",
-            "pt-PT": "La portugala",
-            "id-ID": "La indonezia",
-            "eo-001": "Esperanto"
-        },
-        "theme": {
-            "theme-sel": "Etosa elekto",
-            "light": "Hela",
-            "dark": "Malhela",
-            "auto": "Aŭtomata"
-        },
-        "ttii": "(Tradukado nekompleta)",
-        "fonts": {
-            "font-sel": "Tipara elekto",
-            "font-sel-ps": "Tiparo estos montrata post la ŝargado",
-            "sys": "Sistema tiparo",
-            "lofinia": "Lofinia tiparo (nekompleta)"
-        }
-    }
+  "comp_navbar": {
+    "home": "Hejmpaĝo",
+    "aboutUs": "Pri ni",
+    "joinUs": "Aliĝu al ni",
+    "motionMatrix": "Movada matrico",
+    "library": "Biblioteko",
+    "blog": "Blogo",
+    "encAndDec": "Ĉifrado/malĉifrado ilo",
+    "onlineSelfVerificationor": "Reta memverigo",
+    "posters": "Afiŝoj",
+    "notice": "Anoncoj",
+    "anonymousSecureCommunication": "Noma sekura komunikado",
+    "tools": "Iloj",
+    "other": "Aliaj",
+    "caaAi": "CAA artefarita inteligenteco",
+    "halfAnonCombineVote": "Duonanonima kunvoĉdono",
+    "bfc": "Nigra Flago Ĉinio",
+    "levelPage_list": "Limigita paĝo",
+    "langs": {
+      "lang-sel": "Lingva elekto",
+      "zh-CN": "Simpligita ĉina",
+      "en-US": "La angla",
+      "zh-Hant": "Tradicia ĉina",
+      "es": "La hispana",
+      "ru": "La rusa",
+      "el": "La greka",
+      "pt-PT": "La portugala",
+      "id-ID": "La indonezia",
+      "eo-001": "Esperanto"
+    },
+    "theme": {
+      "theme-sel": "Etosa elekto",
+      "light": "Hela",
+      "dark": "Malhela",
+      "auto": "Aŭtomata"
+    },
+    "ttii": "(Tradukado nekompleta)",
+    "fonts": {
+      "font-sel": "Tipara elekto",
+      "font-sel-ps": "Tiparo estos montrata post la ŝargado",
+      "sys": "Sistema tiparo",
+      "lofinia": "Lofinia tiparo (nekompleta)"
+    },
+    "contact": "Kontakto"
+  }
 }
