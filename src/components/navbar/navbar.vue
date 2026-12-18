@@ -135,7 +135,7 @@ const level:Ref<number>=ref(checkLevel());
           <li class="nav-item col-6 col-lg-auto text-center"><router-link class="nav-link" :class="{'active':(curRouteName=='home')}" :to="{name:'home'}">{{t(`${lp}.home`)}}</router-link></li>
           <li class="nav-item col-6 col-lg-auto text-center"><router-link class="nav-link" :class="{'active':(curRouteName=='joinUs')}" :to="{name:'joinUs'}">{{t(`${lp}.joinUs`)}}</router-link></li>
           <li class="nav-item col-6 col-lg-auto text-center"><router-link class="nav-link" :class="{'active':(curRouteName=='motionMatrix')}" :to="{name:'motionMatrix'}">{{t(`${lp}.motionMatrix`)}}</router-link></li>
-          <li class="nav-item col-6 col-lg-auto text-center"><a class="nav-link" href="https://blackflagchina.notion.site" target="_blank" rel="noopener">{{t(`${lp}.bfc`)}} <svg-bsi-box-arrow-up-right width="10" height="10"/></a></li>
+          <li class="nav-item col-6 col-lg-auto text-center"><a class="nav-link" href="https://blackflagchina.notion.site/BlackFlagChina-3ded0e286c55802abdfeea7dc2a14b32" target="_blank" rel="noopener">{{t(`${lp}.bfc`)}} <svg-bsi-box-arrow-up-right width="10" height="10"/></a></li>
           <li class="nav-item col-6 col-lg-auto text-center"><a class="nav-link" href="mailto:PRCAnAssn@proton.me">{{t(`${lp}.contact`)}}</a></li>
         </ul>
         <!--<ul class="navbar-nav flex-row flex-wrap nav-1">
