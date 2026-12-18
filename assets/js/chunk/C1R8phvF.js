@@ -1,1 +1,0 @@
-import{i as a,c as s,r as p,a as o,s as e,A as i}from"./DGom6HXD.js";import"./-3AG11oG.js";import"../BZoa6Nqq.js";function m(){a&&console.log("[main-spa.ts] 进入"),s(i).use(p).use(o).mount("#app"),e()}export{m as default};
