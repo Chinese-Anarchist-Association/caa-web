@@ -48,7 +48,7 @@ const {imgsUrl} = imgLoad();
       <div class="container">
         <div class="row">
           <div class="col-12 col-md-6 d-flex justify-content-center align-items-center">
-            <img class="illustration w-50 bg_only-light-show have-padding" alt="caa-logo" loading="lazy" :src="imgsUrl[0]" data-aos="flip-up"/>
+            <img class="illustration caa-logo-home" alt="中国无政府主义协会 Chinese Anarchist Association" loading="lazy" src="@/assets/img/logo/caa-logo.svg" data-aos="flip-up"/>
           </div>
           <div class="col-12 col-md-6 d-flex justify-content-center align-items-center">
             <div data-aos="zoom-in">
@@ -173,7 +173,7 @@ const {imgsUrl} = imgLoad();
           <div class="col-12 text-center">
             <h2 data-aos="fade-down">{{t(`${lp}.txt-11`)}}</h2>
           </div>
-          <div class="col-12 col-md-6 col-lg-3 mt-2" v-for="(imgUrl,index) in imgsUrl.slice(2,6)">
+          <div class="col-12 col-md-6 col-lg-3 mt-2" v-for="(imgUrl,index) in imgsUrl.slice(0,4)">
             <div class="card" data-aos="flip-up" :data-aos-delay="(index%2==0)?0:200">
               <img class="card-img" alt="photo" loading="lazy" :src="imgUrl"/>
             </div>
