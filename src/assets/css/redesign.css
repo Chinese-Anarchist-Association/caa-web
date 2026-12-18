@@ -29,3 +29,8 @@ img{max-width:100%;height:auto}
  .btn{width:100%}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+.navbar{position:fixed;top:0;left:0;right:0;z-index:1030;background:rgba(20,20,20,.92)!important}
+.navbar .navbar-toggler{border:1px solid rgba(255,255,255,.6);padding:.35rem .6rem}
+.navbar .navbar-toggler-icon{filter:invert(1)}
+.navbar .nav-link,.navbar .navbar-brand{color:#fff}
