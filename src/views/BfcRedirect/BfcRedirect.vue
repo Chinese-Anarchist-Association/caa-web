@@ -10,6 +10,6 @@ autoLoadLocale(lp,()=>{useTitle(`${t(`${lp}.title`)} - ${t('global.name')}`);});
 <div class="container text-center">
   <h2>{{t(`${lp}.title`)}}</h2>
   <p class="general-text">{{t(`${lp}.body`)}}</p>
-  <a class="btn btn-primary" href="https://blackflagchina.notion.site" target="_blank" rel="noopener">{{t(`${lp}.btn`)}} ↗</a>
+  <a class="btn btn-primary" href="https://blackflagchina.notion.site/BlackFlagChina-3ded0e286c55802abdfeea7dc2a14b32" target="_blank" rel="noopener">{{t(`${lp}.btn`)}} ↗</a>
 </div>
 </template>

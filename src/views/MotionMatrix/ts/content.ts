@@ -3,7 +3,7 @@ import {marked} from "marked";
 export default function (){
     const content:Ref<string>=ref((()=>{
         return marked(`
-**黑旗中国网（资料库）**：https://blackflagchina.notion.site
+**黑旗中国网（资料库）**：https://blackflagchina.notion.site/BlackFlagChina-3ded0e286c55802abdfeea7dc2a14b32
 
 **官网**：https://www.caanet.top/
 
