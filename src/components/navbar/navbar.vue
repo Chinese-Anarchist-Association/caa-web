@@ -5,7 +5,6 @@ import {onMounted, onUnmounted, type Ref, ref, watch} from "vue";
 import {useRoute} from "vue-router";
 import {useCookies} from "@vueuse/integrations/useCookies";
 import {isDev} from "@/ts/env/packMode.ts";
-import {isClient} from "@/ts/env/ssr.ts";
 import {checkLevel, getLevelColor} from "@/ts/global/aealk.ts";
 
 const route = useRoute();
@@ -89,9 +88,6 @@ function routeName_onChange(){
 //endregion
 
 
-function getLocationHref(){
-  return window.location.href;
-}
 
 //region fonts
 type FontsName='sys'|'lofinia'|'dsDigital'|'journal';
