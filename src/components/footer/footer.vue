@@ -21,7 +21,7 @@ siteNum.value=siteNumber;
     <div class="text-center">
       <strong class="big-font-0">CAA</strong>
       <br/>
-      <span>{{t('global.name')}}</span>
+      <span>{{t('global.name')}}</span><br/><a href="https://blackflagchina.notion.site" target="_blank" rel="noopener">{{t(`${lp}.bfc`)}}</a> · <a href="mailto:PRCAnAssn@proton.me">PRCAnAssn@proton.me</a>
     </div>
     <div class="mt-auto">
       <span>Copyright (C) 2026 CAA, All rights reserved.</span>

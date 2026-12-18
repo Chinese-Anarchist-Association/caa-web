@@ -5,7 +5,6 @@ import {autoLoadLocale} from "@/utils/vue/autoLoadLocale.ts";
 import aos from "@/plugins/aos.ts";
 import imgLoad from "@/views/Home/ts/imgLoad.ts";
 import weAreUnited from "@/views/Home/ts/weAreUnited.ts";
-import easterEgg_init from './ts/easterEgg';
 
 const {gt:t}=autoUseI18n();
 const lp:string="view_Home";
@@ -23,8 +22,6 @@ const {
 }=weAreUnited();
 void weAreUnitedContainer;//消除构建报错TS6133
 
-const {easterEgg,easterEgg_click,isReady:ee_isReady,}=easterEgg_init();
-void easterEgg;
 </script>
 
 <template>
@@ -36,14 +33,20 @@ void easterEgg;
         <h1 data-aos="fade-down" data-aos-offset="0" data-aos-delay="300">{{t(`${lp}.txt-0-0`)}}</h1>
         <p data-aos="fade-up" data-aos-offset="0" data-aos-delay="500">{{t(`${lp}.subTitle`)}}</p>
       </div>
-      <div id="easterEgg" ref="easterEgg" @click="easterEgg_click" @contextmenu.prevent="easterEgg_click"
-           :class="{'notReady':(!ee_isReady),'isReady':(ee_isReady)}"
-      >
-        <svg-a-anarchy class="svgObj"/>
-        <router-link :to="{name:'aParty'}" class="ee-link" v-if="ee_isReady"/>
-      </div>
     </section>
 
+    <section class="bg-b overflow-hidden">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-6 mt-2"><h2>{{t(`${lp}.whoTitle`)}}</h2><p class="general-text">{{t(`${lp}.who`)}}</p></div>
+          <div class="col-12 col-md-6 mt-2"><h2>{{t(`${lp}.claimTitle`)}}</h2><p class="general-text">{{t(`${lp}.claim`)}}</p></div>
+          <div class="col-12 col-md-6 mt-2"><h2>{{t(`${lp}.workTitle`)}}</h2><p class="general-text">{{t(`${lp}.work`)}}</p>
+            <a class="btn btn-primary" href="https://blackflagchina.notion.site" target="_blank" rel="noopener">{{t(`${lp}.bfcBtn`)}} ↗</a></div>
+          <div class="col-12 col-md-6 mt-2"><h2>{{t(`${lp}.joinTitle`)}}</h2><p class="general-text">{{t(`${lp}.join`)}}</p>
+            <router-link class="btn btn-primary" :to="{name:'joinUs'}">{{t(`${lp}.txt-31`)}}</router-link></div>
+        </div>
+      </div>
+    </section>
     <section class="pt-2rem pb-2rem bg-a overflow-hidden">
       <div class="container">
         <div class="row">
@@ -185,58 +188,6 @@ void easterEgg;
       <div class="container">
         <div class="row">
           <div class="col-12 text-center">
-            <h2 data-aos="fade-down">{{t(`${lp}.txt-34`)}}</h2>
-          </div>
-          <div class="col-12">
-            <router-link class="btn btn-primary w-100 h-100 d-flex justify-content-center align-items-center no-rad" :to="{path: '/l/doc/178'}" data-aos="fade-up">
-              {{t(`${lp}.txt-36`)}}
-            </router-link>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="pt-2rem pb-2rem bg-a overflow-hidden">
-      <div class="container">
-        <div class="row">
-          <div class="col-12 text-center">
-            <h2 data-aos="fade-down">{{t(`${lp}.txt-35`)}}</h2>
-          </div>
-
-          <div class="col-6 col-md-3 mt-1">
-            <router-link class="card h-100 text-decoration-none" data-aos="fade-right" :to="{path: '/l/doc/177'}">
-              <div class="card-body d-flex justify-content-center align-items-center">
-                <span>177</span>
-              </div>
-            </router-link>
-          </div>
-          <div class="col-6 col-md-3 mt-1">
-            <router-link class="card h-100 text-decoration-none" data-aos="fade-left" :to="{path: '/l/doc/34'}">
-              <div class="card-body d-flex justify-content-center align-items-center">
-                <span>34</span>
-              </div>
-            </router-link>
-          </div>
-          <div class="col-6 col-md-3 mt-1">
-            <router-link class="card h-100 text-decoration-none" data-aos="fade-right" :to="{path: '/l/doc/36'}">
-              <div class="card-body d-flex justify-content-center align-items-center">
-                <span>36</span>
-              </div>
-            </router-link>
-          </div>
-          <div class="col-6 col-md-3 mt-1">
-            <router-link class="card h-100 text-decoration-none" data-aos="fade-left" :to="{path: '/l/doc/52'}">
-              <div class="card-body d-flex justify-content-center align-items-center">
-                <span>52</span>
-              </div>
-            </router-link>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="pt-2rem pb-2rem bg-b overflow-hidden">
-      <div class="container">
-        <div class="row">
-          <div class="col-12 text-center">
             <h2 data-aos="fade-down">{{`${t(`${lp}.txt-32`)}${t(`${lp}.txt-0-0`)}`}}</h2>
           </div>
           <div class="col-12 mt-2">
@@ -253,7 +204,7 @@ void easterEgg;
             <a class="btn btn-primary w-100 h-100 d-flex justify-content-center align-items-center" data-aos="fade-up"
                href="mailto:PRCAnAssn@proton.me"
             >
-              {{t(`${lp}.txt-33`)}}<em>PRCAnAssn@proton.me</em>
+              {{t(`${lp}.txt-33`)}}<em>PRCAnAssn@proton.me</em><br/><small>{{t(`${lp}.contactNote`)}}</small>
             </a>
           </div>
         </div>
@@ -274,6 +225,5 @@ void easterEgg;
 <style scoped lang="scss" src="@/assets/scss/color/view/Home.scss"></style>
 <style scoped lang="scss" src="./scss/Home.scss"></style>
 <style scoped lang="scss" src="./scss/weAreUnited.scss"></style>
-<style scoped lang="scss" src="./scss/easterEgg.scss"/>
 
 <style scoped lang="css" src="aos/dist/aos.css"></style>

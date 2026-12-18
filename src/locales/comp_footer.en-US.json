@@ -1,0 +1,12 @@
+{
+  "comp_footer": {
+    "site": {
+      "title": "Current site: ",
+      "source": "Original site",
+      "mirror": "Mirror site",
+      "num": "-"
+    },
+    "updateTime": "Updated: ",
+    "bfc": "Black Flag China"
+  }
+}
