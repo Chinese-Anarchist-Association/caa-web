@@ -4,7 +4,6 @@ import {autoUseI18n} from "@/utils/i18nUtils.ts";
 import {autoLoadLocale} from "@/utils/vue/autoLoadLocale.ts";
 import aos from "@/plugins/aos.ts";
 import imgLoad from "@/views/Home/ts/imgLoad.ts";
-import weAreUnited from "@/views/Home/ts/weAreUnited.ts";
 
 const {gt:t}=autoUseI18n();
 const lp:string="view_Home";
@@ -17,21 +16,19 @@ aos();
 
 const {imgsUrl} = imgLoad();
 
-const {
-  weAreUnitedContainer
-}=weAreUnited();
-void weAreUnitedContainer;//消除构建报错TS6133
 
 </script>
 
 <template>
   <div id="home">
     <section id="firstSection">
-      <img alt="CAA" id="weAreUnited_bgImg" :src="imgsUrl[1]"/>
-      <canvas id="weAreUnited_container" ref="weAreUnitedContainer"></canvas>
       <div id="firstSection_title">
         <h1 data-aos="fade-down" data-aos-offset="0" data-aos-delay="300">{{t(`${lp}.txt-0-0`)}}</h1>
         <p data-aos="fade-up" data-aos-offset="0" data-aos-delay="500">{{t(`${lp}.subTitle`)}}</p>
+        <div class="hero-actions" data-aos="fade-up" data-aos-offset="0" data-aos-delay="700">
+          <router-link class="btn btn-primary" :to="{name:'joinUs'}">{{t(`${lp}.txt-31`)}}</router-link>
+          <a class="btn btn-outline-light" href="https://blackflagchina.notion.site/BlackFlagChina-3ded0e286c55802abdfeea7dc2a14b32" target="_blank" rel="noopener">{{t(`${lp}.bfcBtn`)}} ↗</a>
+        </div>
       </div>
     </section>
 
@@ -224,6 +221,5 @@ void weAreUnitedContainer;//消除构建报错TS6133
 
 <style scoped lang="scss" src="@/assets/scss/color/view/Home.scss"></style>
 <style scoped lang="scss" src="./scss/Home.scss"></style>
-<style scoped lang="scss" src="./scss/weAreUnited.scss"></style>
 
 <style scoped lang="css" src="aos/dist/aos.css"></style>
