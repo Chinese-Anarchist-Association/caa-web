@@ -5,7 +5,6 @@ import {onMounted, onUnmounted, type Ref, ref, watch} from "vue";
 import {useRoute} from "vue-router";
 import {useCookies} from "@vueuse/integrations/useCookies";
 import {isDev} from "@/ts/env/packMode.ts";
-import {checkLevel, getLevelColor} from "@/ts/global/aealk.ts";
 
 const route = useRoute();
 
@@ -116,7 +115,8 @@ onMounted(()=>{
 //endregion
 
 
-const level:Ref<number>=ref(checkLevel());
+const level:Ref<number>=ref(0);
+function getLevelColor(lv:number){return ['white','green','blue','red'][lv] ?? 'white';}
 </script>
 
 <template>
