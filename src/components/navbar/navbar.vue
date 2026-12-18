@@ -4,7 +4,6 @@ import {autoUseI18n, getCurrentLocale, switchLocale} from "@/utils/i18nUtils.ts"
 import {onMounted, onUnmounted, type Ref, ref, watch} from "vue";
 import {useRoute} from "vue-router";
 import {useCookies} from "@vueuse/integrations/useCookies";
-import isUseCaaMask from "@/ts/env/isUseCaaMask.ts";
 import {isDev} from "@/ts/env/packMode.ts";
 import {isClient} from "@/ts/env/ssr.ts";
 import {checkLevel, getLevelColor} from "@/ts/global/aealk.ts";
@@ -89,12 +88,6 @@ function routeName_onChange(){
 }
 //endregion
 
-function leaveBtn_click(){
-  useCookies().remove('itcaa',{
-    path: '/',
-  });
-  location.reload();
-}
 
 function getLocationHref(){
   return window.location.href;
@@ -133,7 +126,7 @@ const level:Ref<number>=ref(checkLevel());
 <template>
   <nav ref="navbar" class="navbar navbar-expand-lg bg-body-tertiary">
     <div class="container-fluid">
-      <router-link class="navbar-brand" :to="{ name: 'level'}" id="navbar-head-btn" :style="{'color':getLevelColor(level)}">
+      <router-link class="navbar-brand" :to="{ name: 'home'}" id="navbar-head-btn" :style="{'color':getLevelColor(level)}">
         <span>C</span>
         <svg-a-anarchy class="svgObj"/>
         <span>A</span>
@@ -143,58 +136,11 @@ const level:Ref<number>=ref(checkLevel());
       </button>
       <div class="collapse navbar-collapse" id="navbarSupportedContent">
         <ul class="navbar-nav flex-row flex-wrap me-auto nav-0">
-          <li class="nav-item col-6 col-lg-auto text-center">
-            <router-link class="nav-link" :class="{'active':(curRouteName=='home')}" aria-current="page" :to="{ name: 'home'}">{{t(`${lp}.home`)}}</router-link>
-          </li>
-          <li class="nav-item col-6 col-lg-auto text-center">
-            <router-link class="nav-link" :class="{'active':(curRouteName=='notice')}" aria-current="page" :to="{ name: 'notice'}">{{t(`${lp}.notice`)}}</router-link>
-          </li>
-          <li class="nav-item col-6 col-lg-auto text-center">
-            <router-link class="nav-link" :class="{'active':(curRouteName=='blog' || curRouteName?.startsWith('blog_ct-'))}" aria-current="page" :to="{ name: 'blog'}">{{t(`${lp}.blog`)}}</router-link>
-          </li>
-          <li class="nav-item col-6 col-lg-auto text-center">
-            <router-link class="nav-link" :class="{'active':(curRouteName=='library' || curRouteName?.startsWith('library_doc-'))}" aria-current="page" :to="{ name: 'library'}">{{t(`${lp}.library`)}}</router-link>
-          </li>
-          <li class="nav-item col-6 col-lg-auto text-center">
-            <router-link class="nav-link" :class="{'active':(curRouteName=='joinUs')}" aria-current="page" :to="{ name: 'joinUs'}">{{t(`${lp}.joinUs`)}}</router-link>
-          </li>
-          <li class="nav-item dropdown col-12 col-lg-auto hover-dropdown nav-btn">
-            <a class="nav-link hover-dropdown-btn text-center unSelectable dropdown-toggle" aria-current="page" role="button">{{t(`${lp}.other`)}}</a>
-            <ul class="dropdown-menu">
-              <li class="nav-item col-lg-auto text-center">
-                <router-link class="nav-link" :class="{'active':(curRouteName=='posters')}" aria-current="page" :to="{ name: 'posters'}">{{t(`${lp}.posters`)}}</router-link>
-              </li>
-              <li class="nav-item col-lg-auto text-center">
-                <router-link class="nav-link" :class="{'active':(curRouteName=='motionMatrix')}" aria-current="page" :to="{ name: 'motionMatrix'}">{{t(`${lp}.motionMatrix`)}}</router-link>
-              </li>
-              <li class="nav-item col-lg-auto text-center">
-                <router-link class="nav-link" :class="{'active':(curRouteName=='levelPage_list')}" aria-current="page" :to="{ name: 'levelPage_list'}">{{t(`${lp}.levelPage_list`)}}</router-link>
-              </li>
-              <!--<li class="nav-item col-lg-auto text-center">
-                <router-link class="nav-link" :class="{'active':(curRouteName=='llmAi')}" aria-current="page" :to="{ name: 'llmAi'}">{{t(`${lp}.caaAi`)}}</router-link>
-              </li>-->
-            </ul>
-          </li>
-          <li class="nav-item dropdown col-12 col-lg-auto hover-dropdown nav-btn">
-            <a class="nav-link hover-dropdown-btn text-center unSelectable dropdown-toggle" aria-current="page" role="button">{{t(`${lp}.tools`)}}</a>
-            <ul class="dropdown-menu">
-              <li class="nav-item col-lg-auto text-center">
-                <router-link class="nav-link" :class="{'active':(curRouteName=='encAndDec')}" aria-current="page" :to="{ name: 'encAndDec'}">{{t(`${lp}.encAndDec`)}}</router-link>
-              </li>
-              <li class="nav-item col-lg-auto text-center">
-                <router-link class="nav-link" :class="{'active':(curRouteName=='onlineSelfVerificationor')}" aria-current="page" :to="{ name: 'onlineSelfVerificationor'}">{{t(`${lp}.onlineSelfVerificationor`)}}</router-link>
-              </li>
-              <li class="nav-item col-lg-auto text-center">
-                <router-link class="nav-link" :class="{'active':(curRouteName=='halfAnonVote')}" aria-current="page" :to="{ name: 'halfAnonCombineVote'}">{{t(`${lp}.halfAnonCombineVote`)}}</router-link>
-              </li>
-            </ul>
-          </li>
-          <li class="nav-item col-6 col-lg-auto text-center">
-            <a class="nav-link" aria-current="page" href="https://gyroject.github.io/BlackFlagChina">
-              {{t(`${lp}.bfc`)}}
-              <svg-bsi-box-arrow-up-right width="10" height="10"/>
-            </a>
-          </li>
+          <li class="nav-item col-6 col-lg-auto text-center"><router-link class="nav-link" :class="{'active':(curRouteName=='home')}" :to="{name:'home'}">{{t(`${lp}.home`)}}</router-link></li>
+          <li class="nav-item col-6 col-lg-auto text-center"><router-link class="nav-link" :class="{'active':(curRouteName=='joinUs')}" :to="{name:'joinUs'}">{{t(`${lp}.joinUs`)}}</router-link></li>
+          <li class="nav-item col-6 col-lg-auto text-center"><router-link class="nav-link" :class="{'active':(curRouteName=='motionMatrix')}" :to="{name:'motionMatrix'}">{{t(`${lp}.motionMatrix`)}}</router-link></li>
+          <li class="nav-item col-6 col-lg-auto text-center"><a class="nav-link" href="https://blackflagchina.notion.site" target="_blank" rel="noopener">{{t(`${lp}.bfc`)}} <svg-bsi-box-arrow-up-right width="10" height="10"/></a></li>
+          <li class="nav-item col-6 col-lg-auto text-center"><a class="nav-link" href="mailto:PRCAnAssn@proton.me">{{t(`${lp}.contact`)}}</a></li>
         </ul>
         <!--<ul class="navbar-nav flex-row flex-wrap nav-1">
           <li class="nav-item py-2 py-lg-1 col-12 col-lg-auto">
@@ -347,16 +293,6 @@ const level:Ref<number>=ref(checkLevel());
                 </button>
               </li>
             </ul>
-          </li>
-          <li class="nav-item col-6 col-lg-auto d-flex flex-ai-c justify-content-center" v-if="isUseCaaMask==='true' && level>=1">
-            <router-link type="button" class="btn btn-link nav-link" :to="{name: 'shareLink',state: {'curLH':(isClient)?getLocationHref():''}}">
-              <svg-bsi-share class="bi" width="24" height="24" ></svg-bsi-share>
-            </router-link>
-          </li>
-          <li class="nav-item col-6 col-lg-auto d-flex flex-ai-c justify-content-center" v-if="isUseCaaMask==='true'">
-            <button type="button" class="btn btn-link nav-link" @click="leaveBtn_click">
-              <svg-bsi-box-arrow-right class="bi" width="24" height="24" ></svg-bsi-box-arrow-right>
-            </button>
           </li>
           <!--<li class="nav-item py-2 py-lg-1 col-12 col-lg-auto">
             <div class="vr d-none d-lg-flex h-100 mx-lg-2 text-white"></div>

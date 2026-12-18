@@ -3,8 +3,6 @@
 import {computed, defineAsyncComponent, ref, type Ref} from "vue";
 import { useHead } from '@unhead/vue';
 import {isServer} from "@/ts/env/ssr.ts";
-import isTrueCaa from "@/ts/global/isTrueCaa.ts";
-import caaMask from "@/ts/App/caaMask.ts";
 import {useRoute} from "vue-router";
 //import loading from "@/components/loading/loading.vue";
 
@@ -35,11 +33,10 @@ function viewMtComput(data:number){//导航栏在获取了自身高度后将传�
   }
 }
 
-const {ChessAmateurAssociation,itcaaSwitchHandler}=caaMask();
 </script>
 
 <template>
-  <div v-if="isTrueCaa===true">
+  <div>
     <navbar v-on:navbarHeight="viewMtComput"/>
     <div class="d-flex flex-column min-vh-100">
       <div ref="view" id="view">
@@ -47,11 +44,6 @@ const {ChessAmateurAssociation,itcaaSwitchHandler}=caaMask();
         <loading/>
       </div>
       <appFooter v-if="!meta.opt.hideFooter"/>
-    </div>
-  </div>
-  <div v-else-if="!isTrueCaa">
-    <div v-if="ChessAmateurAssociation">
-      <chess-amateur-association v-on:itcaaSwitch="itcaaSwitchHandler"/>
     </div>
   </div>
 </template>
@@ -62,3 +54,5 @@ const {ChessAmateurAssociation,itcaaSwitchHandler}=caaMask();
 }
 </style>
 <style lang="scss" src="@/assets/scss/fonts.scss"/>
+
+<style lang="css" src="@/assets/css/redesign.css"/>

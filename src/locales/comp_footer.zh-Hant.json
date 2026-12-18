@@ -1,0 +1,12 @@
+{
+  "comp_footer": {
+    "site": {
+      "title": "當前站點：",
+      "source": "原站點",
+      "mirror": "鏡像站點",
+      "num": "-"
+    },
+    "updateTime": "更新時間：",
+    "bfc": "黑旗中國網"
+  }
+}

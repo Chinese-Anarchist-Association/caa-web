@@ -1,0 +1,12 @@
+{
+  "comp_footer": {
+    "site": {
+      "title": "Situs saat ini: ",
+      "source": "Situs asli",
+      "mirror": "Situs cermin",
+      "num": "-"
+    },
+    "updateTime": "Diperbarui: ",
+    "bfc": "Bendera Hitam Tiongkok"
+  }
+}

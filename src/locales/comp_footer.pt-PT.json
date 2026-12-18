@@ -1,0 +1,12 @@
+{
+  "comp_footer": {
+    "site": {
+      "title": "Site atual: ",
+      "source": "Site original",
+      "mirror": "Site espelho",
+      "num": "-"
+    },
+    "updateTime": "Atualizado: ",
+    "bfc": "Bandeira Negra China"
+  }
+}
