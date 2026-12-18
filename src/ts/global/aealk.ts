@@ -15,7 +15,7 @@ if (typeof window !== 'undefined') {
     const {default: aealk} = await import('auto-encrypt-and-level-key');
     api = await aealk({
         rootPath: '/aealk',
-    }) as AealkApi;
+    }) as unknown as AealkApi;
 }
 
 const initIsSu = (...args: any[]) => api?.initIsSu(...args);
