@@ -115,8 +115,6 @@ onMounted(()=>{
 //endregion
 
 
-const level:Ref<number>=ref(0);
-function getLevelColor(lv:number){return ['white','green','blue','red'][lv] ?? 'white';}
 </script>
 
 <template>
