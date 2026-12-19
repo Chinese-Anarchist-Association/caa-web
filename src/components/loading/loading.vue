@@ -83,9 +83,6 @@ const {lt:t}=autoUseI18n();
   },
   "en-US": {
     "loading": "Loading..."
-  },
-  "eo-001": {
-    "loading": "Ŝarĝante"
   }
 }
 </i18n>
