@@ -1,33 +1,11 @@
 {
   "view_JoinUs": {
     "title": "Bergabung",
-    "gc": {
-      "yes": "Ya",
-      "no": "Tidak",
-      "txt-0": "Halo. Sebelum bergabung, saya ingin mengajukan beberapa pertanyaan.",
-      "txt-10": "Apakah kamu polisi?",
-      "txt-11": "Mengerti.",
-      "txt-1": "Apakah kamu dari Tiongkok?",
-      "txt-2": "Saya paham. Seberapa banyak kamu tahu tentang anarkisme?",
-      "txt-3": "Saya tahu tentang anarkisme",
-      "txt-4": "Saya tidak tahu banyak tentang itu",
-      "txt-5": "Tidak apa-apa, kamu tidak perlu memahami seluruh teori kami sekaligus.",
-      "txt-6": "Bagaimana hidupmu saat ini?",
-      "txt-7": "Saya cukup puas dengan hidup saya",
-      "txt-8": "Tidak baik, saya tidak puas dengan hidup saya",
-      "txt-9": "Saya mengerti.",
-      "txt-12": "Kami akan menilai permintaanmu dan memberitahu jika disetujui.",
-      "txt-13": "Pernahkah kamu memikirkan hal-hal ini?",
-      "txt-14": "Bingung tentang masa depan? Merasakan ketidakadilan masyarakat? Lembur sampai tengah malam dengan upah kecil; setelah bertahun-tahun belajar, pekerjaan lebih sulit daripada ujian; berlari putus asa, tetapi lintasannya sendiri miring. Tidak ada yang bertanya bagaimana kamu ingin hidup; mereka hanya memberitahu bagaimana kamu harus hidup.",
-      "txt-15": "Mereka yang di atas tidak pernah peduli padamu, mengapa menunggu mereka menyelamatkanmu? Tidak ada yang lahir untuk diperlakukan seperti ini, dan tidak ada yang lahir untuk memerintahmu. Kamu tidak butuh persetujuan siapa pun untuk hidup sebagai manusia. Jadilah anarkis: jangan menyembah kekuasaan, jangan menunggu belas kasihan, percayalah pada dirimu dan satu sama lain.",
-      "txt-23": "Pikirkanlah.",
-      "txt-16": "Sekarang izinkan saya memperkenalkan kami",
-      "txt-17": "Setelah bergabung, kamu tidak perlu langsung mengambil pekerjaan. Mulailah dengan membaca, berdiskusi, dan proyek kecil. Lihat materi publik di Bendera Hitam Tiongkok. Bergabunglah dengan grup publik XMPP. Sesuai minat dan waktumu, kamu bisa membantu penerjemahan, pengarsipan, penulisan, desain, atau pekerjaan teknis. Setelah partisipasi jangka panjang, kamu bisa mengenal lebih jauh proyek dan kolaborasi internal kami. Catatan: kami tidak punya kegiatan luring dan tidak meminta data pribadi; QQ tidak digunakan untuk kerja organisasi, kolaborasi melalui XMPP.",
-      "txt-21": "Jadi, siapkah kamu bergabung dengan kami?",
-      "txt-18": "Selamat datang di grup diskusi publik XMPP kami:",
-      "txt-19": "{'xmpp:caa@conference.conversations.im?join'}",
-      "txt-22": "Baik, saya mengerti.",
-      "txt-20": "Percakapan kita berakhir di sini."
-    }
+    "intro": "Kami tidak merekrut secara publik. Mengobrollah dulu dan kami bisa membagikan materi; jika ingin membantu, mulai dengan tugas kecil. Hasilkan secara konsisten dan perlahan kita bekerja bersama.",
+    "how": "Koreksi, ringkasan, glosarium, terjemahan, arsip, desain, dan bantuan teknis bisa dimulai dari kecil. Kepercayaan dibangun dari hasil, bukan pemeriksaan latar belakang.",
+    "emailLabel": "Email",
+    "xmppLabel": "Ruang publik XMPP",
+    "bfcLabel": "Bendera Hitam Tiongkok",
+    "note": "Kami tidak meminta data pribadi dan tidak memiliki kegiatan luring. QQ tidak digunakan untuk kerja organisasi; kolaborasi melalui XMPP. Balasan mungkin lambat."
   }
 }
