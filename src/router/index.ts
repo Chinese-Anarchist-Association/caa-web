@@ -52,7 +52,7 @@ const router = createRouter({
         {
             path: '/ead',
             name: 'encAndDec',
-            component: lazyLoadGuard(() => import('@/views/EncAndDec/EncAndDec.vue')),
+            redirect: '/', //工具页已下线，旧链接回首页
         },
         {
             path: '/b',
@@ -65,7 +65,7 @@ const router = createRouter({
         {
             path: '/osv',
             name: 'onlineSelfVerificationor',
-            component: lazyLoadGuard(()=>import('@/views/OnlineSelfVerificationor/OnlineSelfVerificationor.vue')),
+            redirect: '/', //工具页已下线，旧链接回首页
         },
         {
             path:'/h/ap',//path:'/hidden/AParty',
@@ -107,7 +107,7 @@ const router = createRouter({
         {
             path: '/ai',
             name: 'llmAi',
-            component: lazyLoadGuard(()=>import('@/views/llmAi/llmAi.vue')),
+            redirect: '/', //工具页已下线，旧链接回首页
             meta:{
                 opt_hideFooter: true,
             }
@@ -115,7 +115,7 @@ const router = createRouter({
         {
             path: '/hacv',
             name: 'halfAnonCombineVote',
-            component: lazyLoadGuard(()=>import('@/views/HalfAnonCombineVote/HalfAnonCombineVote.vue'))
+            redirect: '/', //工具页已下线，旧链接回首页
         },
         {
             path: '/le',
