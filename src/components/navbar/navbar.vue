@@ -88,31 +88,6 @@ function routeName_onChange(){
 
 
 
-//region fonts
-type FontsName='sys'|'lofinia'|'dsDigital'|'journal';
-const curFont:Ref<FontsName>=ref('sys');
-function doFontSel(font:FontsName,setCookie:boolean=true){
-  const html:HTMLHtmlElement = document.querySelector("html")!;
-  /*switch(font){
-    case 'sys':
-      break;
-  }*/
-  html.setAttribute('data-font',font);
-  curFont.value=font;
-
-  if (setCookie)
-    useCookies().set('fontFamily', font,{
-      maxAge: 60*60*24*365,
-    });
-}
-onMounted(()=>{
-  const fontCookie:FontsName|undefined=useCookies().get('fontFamily');
-  if (fontCookie!=undefined)
-    doFontSel(fontCookie,false);
-  else
-    doFontSel('sys',true);
-});
-//endregion
 
 
 </script>
@@ -247,41 +222,6 @@ onMounted(()=>{
                   <svg-bsi-check2 :style="(curLoc!='id-ID')?{display: 'none'}:{}" class="bi" width="16" height="16"></svg-bsi-check2>
                   <img class="lang-flag" src="@/assets/svg/flags/id.svg" alt="" loading="lazy" decoding="async"/>
                   Bahasa Indonesia{{(curLoc!='id-ID')?`(${t(`${lp}.langs.id-ID`)})`:''}}
-                </button>
-              </li>
-            </ul>
-          </li>
-          <li class="nav-item col-6 col-lg-auto dropdown d-flex flex-ai-c justify-content-center">
-            <button type="button" class="btn btn-link nav-link dropdown-toggle" data-bs-toggle="dropdown">
-              <svg-bsi-fonts class="bi" width="24" height="24" ></svg-bsi-fonts>
-            </button>
-            <ul class="dropdown-menu dropdown-menu-end">
-              <li class="dropdown-header">
-                <h6>{{t(`${lp}.fonts.font-sel`)}}</h6>
-                <em>{{t(`${lp}.fonts.font-sel-ps`)}}</em>
-              </li>
-              <li>
-                <button @click="doFontSel('sys')" :class="{ 'active': (curFont=='sys') }" class="dropdown-item">
-                  <svg-bsi-check2 :style="(curFont!='sys')?{display: 'none'}:{}" class="bi" width="16" height="16"/>
-                  {{t(`${lp}.fonts.sys`)}}
-                </button>
-              </li>
-              <li>
-                <button @click="doFontSel('lofinia')" :class="{ 'active': (curFont=='lofinia') }" class="dropdown-item">
-                  <svg-bsi-check2 :style="(curFont!='lofinia')?{display: 'none'}:{}" class="bi" width="16" height="16"/>
-                  {{t(`${lp}.fonts.lofinia`)}}
-                </button>
-              </li>
-              <li>
-                <button @click="doFontSel('dsDigital')" :class="{ 'active': (curFont=='dsDigital') }" class="dropdown-item">
-                  <svg-bsi-check2 :style="(curFont!='dsDigital')?{display: 'none'}:{}" class="bi" width="16" height="16"/>
-                  {{t(`${lp}.fonts.dsDigital`)}}
-                </button>
-              </li>
-              <li>
-                <button @click="doFontSel('journal')" :class="{ 'active': (curFont=='journal') }" class="dropdown-item">
-                  <svg-bsi-check2 :style="(curFont!='journal')?{display: 'none'}:{}" class="bi" width="16" height="16"/>
-                  {{t(`${lp}.fonts.journal`)}}
                 </button>
               </li>
             </ul>
