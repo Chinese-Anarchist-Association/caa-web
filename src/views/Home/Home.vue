@@ -3,7 +3,6 @@ import {useTitle} from "@vueuse/core";
 import {autoUseI18n} from "@/utils/i18nUtils.ts";
 import {autoLoadLocale} from "@/utils/vue/autoLoadLocale.ts";
 import aos from "@/plugins/aos.ts";
-import imgLoad from "@/views/Home/ts/imgLoad.ts";
 
 const {gt:t}=autoUseI18n();
 const lp:string="view_Home";
@@ -14,7 +13,6 @@ autoLoadLocale(lp,()=>{
 
 aos();
 
-const {imgsUrl} = imgLoad();
 
 
 </script>
@@ -36,7 +34,7 @@ const {imgsUrl} = imgLoad();
     <section class="bg-b overflow-hidden">
       <div class="container">
         <div class="row">
-          <div class="col-12 mt-2"><h2>{{t(`${lp}.defTitle`)}}</h2><p class="general-text">{{t(`${lp}.def1`)}}</p><p class="general-text">{{t(`${lp}.def2`)}}</p><p class="general-text">{{t(`${lp}.def3`)}}</p></div>
+          <div class="col-12 mt-2"><h2>{{t(`${lp}.defTitle`)}}</h2><p class="general-text">{{t(`${lp}.def1`)}}</p><p class="general-text">{{t(`${lp}.def2`)}}</p><p class="general-text">{{t(`${lp}.def3`)}}</p><p class="general-text">{{t(`${lp}.def4`)}}</p><p class="general-text">{{t(`${lp}.def5`)}}</p></div>
           <div class="col-12 mt-2"><h2>{{t(`${lp}.goalTitle`)}}</h2><p class="general-text">{{t(`${lp}.goalBody`)}}</p><blockquote class="general-text"><p>{{t(`${lp}.goalQuote`)}}</p><footer>{{t(`${lp}.goalCite`)}}</footer></blockquote></div>
           <div class="col-12 mt-2"><h2>{{t(`${lp}.situationTitle`)}}</h2><p class="general-text">{{t(`${lp}.situationBody`)}}</p></div>
           <div class="col-12 col-md-4 mt-2"><div class="card h-100"><div class="card-header"><strong>{{t(`${lp}.claimTitle`)}}</strong></div><div class="card-body"><p class="general-text">{{t(`${lp}.claim`)}}</p></div></div></div>
@@ -119,104 +117,15 @@ const {imgsUrl} = imgLoad();
     <section class="pt-2rem pb-2rem bg-b overflow-hidden">
       <div class="container">
         <div class="row">
-          <div class="col-12 text-center">
-            <h2 data-aos="fade-down">{{t(`${lp}.txt-20`)}}</h2>
-          </div>
           <div class="col-12">
-            <p data-aos="zoom-in">{{t(`${lp}.txt-21`)}}</p>
-          </div>
-          <div class="col-6 col-md-3 mt-1">
-            <div class="card h-100" data-aos="fade-right">
-              <div class="card-header">
-                <strong>{{t(`${lp}.txt-22`)}}</strong>
-              </div>
-              <div class="card-body">
-                <span>{{t(`${lp}.txt-23`)}}</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-6 col-md-3 mt-1">
-            <div class="card h-100" data-aos="fade-left">
-              <div class="card-header">
-                <strong>{{t(`${lp}.txt-24`)}}</strong>
-              </div>
-              <div class="card-body">
-                <span>{{t(`${lp}.txt-25`)}}</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-6 col-md-3 mt-1">
-            <div class="card h-100" data-aos="fade-right">
-              <div class="card-header">
-                <strong>{{t(`${lp}.txt-26`)}}</strong>
-              </div>
-              <div class="card-body">
-                <span>{{t(`${lp}.txt-27`)}}</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-6 col-md-3 mt-1">
-            <div class="card h-100" data-aos="fade-left">
-              <div class="card-header">
-                <strong>{{t(`${lp}.txt-28`)}}</strong>
-              </div>
-              <div class="card-body">
-                <span>{{t(`${lp}.txt-29`)}}</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="pt-2rem pb-2rem bg-a overflow-hidden">
-      <div class="container">
-        <div class="row">
-          <div class="col-12 text-center">
-            <h2 data-aos="fade-down">{{t(`${lp}.txt-11`)}}</h2>
-          </div>
-          <div class="col-12 col-md-6 col-lg-3 mt-2" v-for="(imgUrl,index) in imgsUrl.slice(0,4)">
-            <div class="card" data-aos="flip-up" :data-aos-delay="(index%2==0)?0:200">
-              <img class="card-img" alt="photo" loading="lazy" :src="imgUrl"/>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="pt-2rem pb-2rem bg-b overflow-hidden">
-      <div class="container">
-        <div class="row">
-          <div class="col-12 text-center">
-            <h2 data-aos="fade-down">{{`${t(`${lp}.txt-32`)}${t(`${lp}.txt-0-0`)}`}}</h2>
-          </div>
-          <div class="col-12 mt-2">
-            <router-link class="btn btn-primary w-100 h-100 d-flex justify-content-center align-items-center" :to="{name: 'areYouAn'}" data-aos="fade-right">
-              {{t(`${lp}.txt-30`)}}
-            </router-link>
-          </div>
-          <div class="col-12 mt-2">
-            <router-link class="btn btn-primary w-100 h-100 d-flex justify-content-center align-items-center" :to="{name: 'joinUs'}" data-aos="fade-left">
-              {{t(`${lp}.txt-31`)}}
-            </router-link>
-          </div>
-          <div class="col-12 mt-2">
-            <a class="btn btn-primary w-100 h-100 d-flex justify-content-center align-items-center" data-aos="fade-up"
-               href="mailto:PRCAnAssn@proton.me"
-            >
+            <a class="btn btn-primary w-100 h-100 d-flex justify-content-center align-items-center" data-aos="fade-up" href="mailto:PRCAnAssn@proton.me">
               {{t(`${lp}.txt-33`)}}<em>PRCAnAssn@proton.me</em><br/><small>{{t(`${lp}.contactNote`)}}</small>
             </a>
           </div>
         </div>
       </div>
     </section>
-    <section class="pt-2rem pb-2rem bg-a overflow-hidden" id="aioSection">
-      <div class="h-100 w-100">
-        <div class="text-center">
-          <span class="text-0" data-aos="zoom-in-down">无治即秩序</span><br/>
-          <svg-a-punk-style-circle-a class="svgObj" data-aos="zoom-in"/><br/>
-          <span class="text-1" data-aos="zoom-in-up">Anarchy Is Order</span>
-        </div>
-      </div>
-    </section>
+    
   </div>
 </template>
 
