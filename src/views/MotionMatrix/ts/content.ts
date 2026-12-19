@@ -21,7 +21,7 @@ export default function (){
 
 **Substack**：https://substack.com/@chineseanarchistassociation
 
-**XMPP 公开房间**：xmpp:caa@conference.conversations.im?join
+**XMPP 公开房间**：https://xmpp.link/#prcanassn%40conference.conversations.im%3Fjoin
 
 **邮箱**：PRCAnAssn@proton.me
 
