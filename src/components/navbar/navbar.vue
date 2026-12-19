@@ -107,7 +107,6 @@ function routeName_onChange(){
           <li class="nav-item col-6 col-lg-auto text-center"><router-link class="nav-link" :class="{'active':(curRouteName=='joinUs')}" :to="{name:'joinUs'}">{{t(`${lp}.joinUs`)}}</router-link></li>
           <li class="nav-item col-6 col-lg-auto text-center"><router-link class="nav-link" :class="{'active':(curRouteName=='motionMatrix')}" :to="{name:'motionMatrix'}">{{t(`${lp}.motionMatrix`)}}</router-link></li>
           <li class="nav-item col-6 col-lg-auto text-center"><a class="nav-link" href="https://blackflagchina.notion.site/BlackFlagChina-3ded0e286c55802abdfeea7dc2a14b32" target="_blank" rel="noopener">{{t(`${lp}.bfc`)}} <svg-bsi-box-arrow-up-right width="10" height="10"/></a></li>
-          <li class="nav-item col-6 col-lg-auto text-center"><a class="nav-link" href="mailto:PRCAnAssn@proton.me">{{t(`${lp}.contact`)}}</a></li>
         </ul>
         <!--<ul class="navbar-nav flex-row flex-wrap nav-1">
           <li class="nav-item py-2 py-lg-1 col-12 col-lg-auto">
@@ -160,13 +159,6 @@ function routeName_onChange(){
             <ul class="dropdown-menu dropdown-menu-end lang-menu">
               <li>
                 <h6 class="dropdown-header">{{t(`${lp}.langs.lang-sel`)}}</h6>
-              </li>
-              <li>
-                <button @click="doLangSel('eo-001')" :class="{ 'active': (curLoc=='eo-001') }" class="dropdown-item">
-                  <svg-bsi-check2 :style="(curLoc!='eo-001')?{display: 'none'}:{}" class="bi" width="16" height="16"></svg-bsi-check2>
-                  <img class="lang-flag" src="@/assets/svg/flags/eo.svg" alt="" loading="lazy" decoding="async"/>
-                  Esperanto{{(curLoc!='eo-001')?`(${t(`${lp}.langs.eo-001`)})`:''}}
-                </button>
               </li>
               <li>
                 <button @click="doLangSel('zh-CN')" :class="{ 'active': (curLoc=='zh-CN') }" class="dropdown-item">

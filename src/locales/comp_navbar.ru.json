@@ -2,8 +2,8 @@
   "comp_navbar": {
     "home": "Главная",
     "aboutUs": "О нас",
-    "joinUs": "Присоединиться к нам",
-    "motionMatrix": "Матрица движения",
+    "joinUs": "Контакт",
+    "motionMatrix": "Матрица CAA",
     "langs": {
       "lang-sel": "Выбор языка",
       "zh-CN": "Упрощённый китайский",

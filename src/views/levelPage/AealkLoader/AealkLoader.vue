@@ -75,16 +75,6 @@ onMounted(async ()=>{
       "3": "没有访问权限。",
       "5": "未知错误。"
     }
-  },
-  "eo-001": {
-    "title": "Limigita paĝo",
-    "status": {
-      "0": "Malĉifrado estas en progreso……",
-      "1": "Malsukcesis akiri la enhavon.",
-      "2": "Eraro de alirpermeso!",
-      "3": "Vi ne havas alirpermeson.",
-      "5": "Nekonata eraro."
-    }
   }
 }
 </i18n>

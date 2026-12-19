@@ -130,10 +130,6 @@ function bigView_click(){
   "zh-CN": {
     "title": "公告",
     "title2": "公告栏"
-  },
-  "eo-001": {
-    "title": "Anonco",
-    "title2": "Anoncoj"
   }
 }
 </i18n>

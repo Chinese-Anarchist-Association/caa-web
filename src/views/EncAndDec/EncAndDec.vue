@@ -189,34 +189,6 @@ const {
     "b1024": "1024进制",
     "b4096": "4096进制",
     "b20992": "20992进制"
-  },
-  "eo-001": {
-    "title": "Ilo por ĉifrado kaj malĉifrado",
-    "encTitle": "Dosiera ĉifrado",
-    "decTitle": "Dosiera malĉifrado",
-    "inputFileEnc": "Elektu dosieron por ĉifri:",
-    "inputFileDec": "Elektu dosieron por malĉifri:",
-    "password": "Pasvorto:",
-    "pwPlaceholder": "Lasu malplena por uzi la defaŭltan pasvorton",
-    "encButton": "Ĉifru kaj elŝutu",
-    "decButton": "Malĉifru kaj elŝutu",
-    "encError": "Ĉifrado malsukcesis",
-    "decError": "Malĉifrado malsukcesis",
-    "encTextTitle": "Teksta ĉifrado",
-    "decTextTitle": "Teksta malĉifrado",
-    "encContent": "Enhavo por ĉifri",
-    "decContent": "Enhavo por malĉifri",
-    "encTextButton": "Plenumu tekstan ĉifradon",
-    "decTextButton": "Plenumu tekstan malĉifradon",
-    "output": "Eligo",
-    "baseSel": "Bazo",
-    "b16": "Dezseksa (16-baza)",
-    "b62": "62-baza",
-    "b64": "64-baza",
-    "b94": "94-baza",
-    "b1024": "1024-baza",
-    "b4096": "4096-baza",
-    "b20992": "20992-baza"
   }
 }
 </i18n>

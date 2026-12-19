@@ -121,10 +121,6 @@ onUnmounted(()=>{
   "en-US": {
     "title": "Not Found",
     "txt-0": "Back to Home"
-  },
-  "eo-001": {
-    "title": "Ne trovita",
-    "txt-0": "Reen al Hejmpaĝo"
   }
 }
 </i18n>
