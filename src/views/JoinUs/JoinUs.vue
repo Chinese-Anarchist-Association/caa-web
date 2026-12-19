@@ -13,7 +13,7 @@ autoLoadLocale(lp,()=>{useTitle(`${t(`${lp}.title`)} - ${t('global.name')}`);});
   <p class="general-text">{{t(`${lp}.how`)}}</p>
   <div class="contact-list">
     <p><b>{{t(`${lp}.emailLabel`)}}</b>：<a href="mailto:PRCAnAssn@proton.me">PRCAnAssn@proton.me</a></p>
-    <p><b>{{t(`${lp}.xmppLabel`)}}</b>：<a href="xmpp:caa@conference.conversations.im?join">caa@conference.conversations.im</a></p>
+    <p><b>{{t(`${lp}.xmppLabel`)}}</b>：<a href="https://xmpp.link/#prcanassn%40conference.conversations.im%3Fjoin">prcanassn@conference.conversations.im</a></p>
     <p><b>{{t(`${lp}.bfcLabel`)}}</b>：<a href="https://blackflagchina.notion.site/BlackFlagChina-3ded0e286c55802abdfeea7dc2a14b32" target="_blank" rel="noopener">blackflagchina.notion.site</a></p>
   </div>
   <p class="general-text">{{t(`${lp}.note`)}}</p>
