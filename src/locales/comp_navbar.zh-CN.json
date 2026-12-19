@@ -2,8 +2,8 @@
   "comp_navbar": {
     "home": "主页",
     "aboutUs": "关于我们",
-    "joinUs": "加入我们",
-    "motionMatrix": "运动矩阵",
+    "joinUs": "联系",
+    "motionMatrix": "CAA矩阵",
     "library": "图书馆",
     "blog": "博客",
     "encAndDec": "加解密工具",
@@ -26,8 +26,7 @@
       "ru": "俄语",
       "el": "希腊语",
       "pt-PT": "葡萄牙语",
-      "id-ID": "印尼语",
-      "eo-001": "世界语"
+      "id-ID": "印尼语"
     },
     "theme": {
       "theme-sel": "主题选择",
