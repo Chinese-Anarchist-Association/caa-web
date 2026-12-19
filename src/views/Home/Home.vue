@@ -23,8 +23,9 @@ const {imgsUrl} = imgLoad();
   <div id="home">
     <section id="firstSection">
       <div id="firstSection_title">
-        <h1 data-aos="fade-down" data-aos-offset="0" data-aos-delay="300">{{t(`${lp}.txt-0-0`)}}</h1>
-        <p data-aos="fade-up" data-aos-offset="0" data-aos-delay="500">{{t(`${lp}.subTitle`)}}</p>
+        <p class="hero-kicker" data-aos="fade-down" data-aos-offset="0" data-aos-delay="100">{{t(`${lp}.heroKicker`)}}</p>
+        <h1 data-aos="fade-down" data-aos-offset="0" data-aos-delay="300">{{t(`${lp}.heroTitle`)}}</h1>
+        <p data-aos="fade-up" data-aos-offset="0" data-aos-delay="500">{{t(`${lp}.heroLead`)}}</p>
         <div class="hero-actions" data-aos="fade-up" data-aos-offset="0" data-aos-delay="700">
           <router-link class="btn btn-primary" :to="{name:'joinUs'}">{{t(`${lp}.txt-31`)}}</router-link>
           <a class="btn btn-outline-light" href="https://blackflagchina.notion.site/BlackFlagChina-3ded0e286c55802abdfeea7dc2a14b32" target="_blank" rel="noopener">{{t(`${lp}.bfcBtn`)}} ↗</a>
@@ -35,12 +36,12 @@ const {imgsUrl} = imgLoad();
     <section class="bg-b overflow-hidden">
       <div class="container">
         <div class="row">
-          <div class="col-12 col-md-6 mt-2"><h2>{{t(`${lp}.whoTitle`)}}</h2><p class="general-text">{{t(`${lp}.who`)}}</p></div>
-          <div class="col-12 col-md-6 mt-2"><h2>{{t(`${lp}.claimTitle`)}}</h2><p class="general-text">{{t(`${lp}.claim`)}}</p></div>
-          <div class="col-12 col-md-6 mt-2"><h2>{{t(`${lp}.workTitle`)}}</h2><p class="general-text">{{t(`${lp}.work`)}}</p>
-            <a class="btn btn-primary" href="https://blackflagchina.notion.site/BlackFlagChina-3ded0e286c55802abdfeea7dc2a14b32" target="_blank" rel="noopener">{{t(`${lp}.bfcBtn`)}} ↗</a></div>
-          <div class="col-12 col-md-6 mt-2"><h2>{{t(`${lp}.joinTitle`)}}</h2><p class="general-text">{{t(`${lp}.join`)}}</p>
-            <router-link class="btn btn-primary" :to="{name:'joinUs'}">{{t(`${lp}.txt-31`)}}</router-link></div>
+          <div class="col-12 mt-2"><h2>{{t(`${lp}.defTitle`)}}</h2><p class="general-text">{{t(`${lp}.def1`)}}</p><p class="general-text">{{t(`${lp}.def2`)}}</p><p class="general-text">{{t(`${lp}.def3`)}}</p></div>
+          <div class="col-12 mt-2"><h2>{{t(`${lp}.goalTitle`)}}</h2><p class="general-text">{{t(`${lp}.goalBody`)}}</p><blockquote class="general-text"><p>{{t(`${lp}.goalQuote`)}}</p><footer>{{t(`${lp}.goalCite`)}}</footer></blockquote></div>
+          <div class="col-12 mt-2"><h2>{{t(`${lp}.situationTitle`)}}</h2><p class="general-text">{{t(`${lp}.situationBody`)}}</p></div>
+          <div class="col-12 col-md-4 mt-2"><div class="card h-100"><div class="card-header"><strong>{{t(`${lp}.claimTitle`)}}</strong></div><div class="card-body"><p class="general-text">{{t(`${lp}.claim`)}}</p></div></div></div>
+          <div class="col-12 col-md-4 mt-2"><div class="card h-100"><div class="card-header"><strong>{{t(`${lp}.workTitle`)}}</strong></div><div class="card-body"><p class="general-text">{{t(`${lp}.work`)}}</p><a class="btn btn-primary" href="https://blackflagchina.notion.site/BlackFlagChina-3ded0e286c55802abdfeea7dc2a14b32" target="_blank" rel="noopener">{{t(`${lp}.bfcBtn`)}} ↗</a></div></div></div>
+          <div class="col-12 col-md-4 mt-2"><div class="card h-100"><div class="card-header"><strong>{{t(`${lp}.joinTitle`)}}</strong></div><div class="card-body"><p class="general-text">{{t(`${lp}.join`)}}</p><router-link class="btn btn-primary" :to="{name:'joinUs'}">{{t(`${lp}.txt-31`)}}</router-link></div></div></div>
         </div>
       </div>
     </section>
