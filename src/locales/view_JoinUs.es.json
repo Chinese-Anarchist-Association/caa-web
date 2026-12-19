@@ -1,33 +1,11 @@
 {
   "view_JoinUs": {
     "title": "Únete a nosotros",
-    "gc": {
-      "yes": "Sí",
-      "no": "No",
-      "txt-0": "Hola. Antes de unirte, quisiera hacerte algunas preguntas.",
-      "txt-10": "¿Eres policía?",
-      "txt-11": "Entendido.",
-      "txt-1": "¿Eres de China?",
-      "txt-2": "Ya veo. ¿Cuánto sabes del anarquismo?",
-      "txt-3": "Conozco el anarquismo",
-      "txt-4": "No sé mucho de eso",
-      "txt-5": "No pasa nada, no necesitas entender toda nuestra teoría de golpe.",
-      "txt-6": "¿Cómo es tu vida en este momento?",
-      "txt-7": "Estoy bastante satisfecho con mi vida",
-      "txt-8": "Mal, estoy insatisfecho con mi vida",
-      "txt-9": "Entiendo.",
-      "txt-12": "Evaluaremos tu solicitud y te avisaremos si es aprobada.",
-      "txt-13": "¿Has pensado en estas cosas?",
-      "txt-14": "¿Perdido ante el futuro? ¿Sientes la injusticia de la sociedad? Horas extra hasta medianoche por un salario miserable; tras años de estudios, el trabajo es más difícil que los exámenes; corriendo desesperadamente, pero la pista misma está inclinada. Nadie pregunta cómo quieres vivir; solo te dicen cómo debes.",
-      "txt-15": "Los de arriba nunca se preocuparon por ti, ¿por qué esperar que te salven? Nadie nace para ser tratado así, y nadie nace para mandarte. No necesitas la aprobación de nadie para vivir como persona. Hazte anarquista: no adores el poder, no esperes favores, cree en ti y en los demás.",
-      "txt-23": "Piénsalo.",
-      "txt-16": "Ahora déjame presentarnos",
-      "txt-17": "Al unirte, no necesitas asumir trabajo de inmediato. Empieza leyendo, discutiendo y con un proyecto pequeño. Revisa los materiales públicos en Bandera Negra China. Únete al grupo público de XMPP. Según tus intereses y tiempo, puedes ayudar con traducción, archivo, escritura, diseño o trabajo técnico. Tras una participación prolongada, podrás conocer más nuestros proyectos y la colaboración interna. Nota: no tenemos actividades presenciales ni pedimos datos personales; QQ no se usa para el trabajo organizativo, la colaboración es por XMPP.",
-      "txt-21": "Entonces, ¿estás listo para unirte?",
-      "txt-18": "Bienvenido a nuestro grupo público de discusión XMPP:",
-      "txt-19": "{'xmpp:caa@conference.conversations.im?join'}",
-      "txt-22": "Vale, entiendo.",
-      "txt-20": "Nuestra conversación termina aquí."
-    }
+    "intro": "No hacemos reclutamiento público. Habla primero con nosotros y podemos compartir materiales; si quieres ayudar, empieza con una tarea pequeña. Entrega con constancia y poco a poco trabajaremos juntos.",
+    "how": "Corrección, resúmenes, glosario, traducción, archivo, diseño y ayuda técnica pueden empezar en pequeño. La confianza se basa en resultados, no en antecedentes.",
+    "emailLabel": "Correo",
+    "xmppLabel": "Sala pública XMPP",
+    "bfcLabel": "Bandera Negra China",
+    "note": "No pedimos datos personales ni tenemos actividades presenciales. QQ no se usa para trabajo organizativo; la colaboración es por XMPP. Las respuestas pueden tardar."
   }
 }

@@ -2,58 +2,24 @@
 import {autoUseI18n} from "@/utils/i18nUtils.ts";
 import {autoLoadLocale} from "@/utils/vue/autoLoadLocale.ts";
 import {useTitle} from "@vueuse/core";
-import GuidedChat from "@/components/guidedChat/guidedChat.vue";
-import {onMounted, onUnmounted, type Ref, ref} from "vue";
-import type {GcCookieData, GcCookieKey} from "@/components/guidedChat/ts/gc.ts";
-import useGc from "@/views/JoinUs/ts/useGc.ts";
-import sleep from 'sleep';
-
 const {gt:t}=autoUseI18n();
 const lp:string="view_JoinUs";
-
-//语言数据是否加载完成
-let isLocaleLoaded:boolean=false;
-
-autoLoadLocale(lp,()=>{
-  useTitle(`${t(`${lp}.title`)} - ${t('global.name')}`);
-
-  isLocaleLoaded=true;
-});
-
-//当前组件是否存活，在等待中判断，避免内存泄漏
-let isAlive:boolean=true;
-onUnmounted(()=>{
-  isAlive=false;
-});
-
-const {getGcCfc}=useGc(t,`${lp}.gc`);
-const guidedChat:Ref<InstanceType<typeof GuidedChat>|null> = ref(null);
-
-onMounted(async ()=>{
-  while (!isLocaleLoaded && isAlive){
-    await sleep(500);
-  }
-  const gck:GcCookieKey={
-    name:"joinUs_GC_v3",//每次更新内容后需要更改cookie键名，以避免使用过的用户的数据不匹配
-    path:"/JoinUs",
-  }
-  const gcd:GcCookieData|undefined=guidedChat.value!.getCookie(gck);
-  if (gcd!=undefined)
-    guidedChat.value!.initChatFlow(getGcCfc(),gck,gcd.cfsk,gcd.cfh);
-  else
-    guidedChat.value!.initChatFlow(getGcCfc(),gck);
-});
+autoLoadLocale(lp,()=>{useTitle(`${t(`${lp}.title`)} - ${t('global.name')}`);});
 </script>
-
 <template>
-<div id="joinUs">
-  <guided-chat id="guidedChat" ref="guidedChat"></guided-chat>
+<div id="joinUs" class="container py-5">
+  <h1>{{t(`${lp}.title`)}}</h1>
+  <p class="general-text">{{t(`${lp}.intro`)}}</p>
+  <p class="general-text">{{t(`${lp}.how`)}}</p>
+  <div class="contact-list">
+    <p><b>{{t(`${lp}.emailLabel`)}}</b>：<a href="mailto:PRCAnAssn@proton.me">PRCAnAssn@proton.me</a></p>
+    <p><b>{{t(`${lp}.xmppLabel`)}}</b>：<a href="xmpp:caa@conference.conversations.im?join">caa@conference.conversations.im</a></p>
+    <p><b>{{t(`${lp}.bfcLabel`)}}</b>：<a href="https://blackflagchina.notion.site/BlackFlagChina-3ded0e286c55802abdfeea7dc2a14b32" target="_blank" rel="noopener">blackflagchina.notion.site</a></p>
+  </div>
+  <p class="general-text">{{t(`${lp}.note`)}}</p>
 </div>
 </template>
-
-<style scoped lang="scss">
-#guidedChat{
-  height: calc(100vh - var(--view_margin-top));
-  padding: .5rem;
-}
+<style scoped>
+#joinUs{max-width:760px}
+.contact-list{border-top:3px solid #c00;background:#141414;padding:20px;margin:24px 0;line-height:2}
 </style>
